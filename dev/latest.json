@@ -1,12 +1,14 @@
 {
-  "versionCode": 21,
-  "versionName": "0.14.0 DEV",
+  "versionCode": 22,
+  "versionName": "0.15.0 DEV",
   "notes": [
-    "Team rosters and athlete pages with photos, stats and awards",
-    "Fighter photos on Fight Night and boxing",
-    "Follow an athlete in the Family Garage"
+    "Your new app icon",
+    "Sports: upcoming games, standings and teams with rosters",
+    "Old games no longer show as live",
+    "Picture modes: Sharper, Sports, Movie and Vivid",
+    "College teams show their full names"
   ],
-  "file": "Afterburn-DEV-0.14.0.apk",
-  "sha256": "26c8d95032d3a7d73d79cddd0ff39ce5f346cb01ad7615f3225644fc294b4752",
-  "size": 2977684
+  "file": "Afterburn-DEV-0.15.0.apk",
+  "sha256": "ac21d1926d3c50a29bf1f5f635d0728db4be7faf7950487c69cfe0fb6c280e59",
+  "size": 4177259
 }
