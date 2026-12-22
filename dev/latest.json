@@ -1,12 +1,10 @@
 {
-  "versionCode": 19,
-  "versionName": "0.13.0 DEV",
+  "versionCode": 20,
+  "versionName": "0.13.1 DEV",
   "notes": [
-    "New: Sports, with live games ranked and matched to your channels",
-    "Fight Night, Boxing and the Family Garage",
-    "Red Line Alerts when your team's game gets close"
+    "ESPN, Fox Sports 1 and other sports channels are recognized under every common name"
   ],
-  "file": "Afterburn-DEV-0.13.0.apk",
-  "sha256": "fbc9f432c4a2f95f1a92c6b6ad6c2033168e139f8cdaa84c856786c64a6fdf14",
+  "file": "Afterburn-DEV-0.13.1.apk",
+  "sha256": "353b9d175b3ba19ca7600d8e720e48f408d141f6b6fa8667c67ae1a408f841f7",
   "size": 2961300
 }
