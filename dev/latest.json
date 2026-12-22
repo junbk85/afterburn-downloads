@@ -1,12 +1,10 @@
 {
-  "versionCode": 26,
-  "versionName": "0.19.0 DEV",
+  "versionCode": 27,
+  "versionName": "0.19.1 DEV",
   "notes": [
-    "Fix for the crash in Movies and Shows",
-    "Dolby and DTS sound on boxes that could not play it",
-    "Lighter boxes start out fast right away"
+    "Movies and Shows no longer crash: the real cause was found and fixed"
   ],
-  "file": "Afterburn-DEV-0.19.0.apk",
-  "sha256": "45037f2cdec665677d5f489bdfa89c13633c247c9126d9b8f7b7dd71e7a244f3",
+  "file": "Afterburn-DEV-0.19.1.apk",
+  "sha256": "38ceec424ae278d6a294f5faac7972ef5e6ece0710c6260108dbb64ab7514a12",
   "size": 9831672
 }
