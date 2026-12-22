@@ -1,13 +1,13 @@
 {
-  "versionCode": 12,
-  "versionName": "0.8.1 DEV",
+  "versionCode": 14,
+  "versionName": "0.9.0 DEV",
   "notes": [
-    "Movies and Shows open on collections",
-    "Collections open much faster",
-    "Poster centered in the player",
-    "Hold OK on a tile to add or remove it"
+    "Tabs for every link source, with quality badges",
+    "Cast portraits: press OK on an actor for their movies",
+    "Favorites: hold OK on any movie, show or channel",
+    "Faster Movies page. Move or hide your sections"
   ],
-  "file": "Afterburn-DEV-0.8.1.apk",
-  "sha256": "08597d513d08aee360cb3707819aedbc2b99b91098f746f72cedc552275e2818",
-  "size": 2640544
+  "file": "Afterburn-DEV-0.9.0.apk",
+  "sha256": "e3b8038e6d9e2327a63184848424e4495d543a582ff1016d5ff1961fb29ab8da",
+  "size": 2656920
 }
