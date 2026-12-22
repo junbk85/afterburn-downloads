@@ -1,11 +1,13 @@
 {
-  "versionCode": 29,
-  "versionName": "0.21.0 DEV",
+  "versionCode": 28,
+  "versionName": "0.20.0 DEV",
   "notes": [
-    "A new metal look: brushed steel, chrome edges and red metal buttons",
-    "Both players are rebuilt in metal, with easier to read text"
+    "Movies and Shows redrawn to match your pictures",
+    "New sections: IMAX, Dolby Vision, Atmos, 70mm, 4K HDR series, Prestige drama, Mini-series",
+    "Badges show the real formats found in your links",
+    "Details and tech specs button, and Settings and Search beside the clock"
   ],
-  "file": "Afterburn-DEV-0.21.0.apk",
-  "sha256": "dae098227f1c84c9a5adbce73d822f214b5946a72f1e540c5153c6412c3a33d4",
-  "size": 10003160
+  "file": "Afterburn-DEV-0.20.0.apk",
+  "sha256": "b1955167ed8e909da53fa0a27642f2ecd6231a4c11aa444ea29c9e911d9f8cfe",
+  "size": 9986776
 }
