@@ -1,11 +1,12 @@
 {
-  "versionCode": 7,
-  "versionName": "0.4.3 DEV",
+  "versionCode": 8,
+  "versionName": "0.5.0 DEV",
   "notes": [
-    "Clean movie names",
-    "First update to arrive through the app"
+    "Shows: seasons, episodes and continue watching",
+    "The next episode plays by itself",
+    "Hold OK on an episode to mark it watched"
   ],
-  "file": "Afterburn-DEV-0.4.3.apk",
-  "sha256": "75e9f5e841077aa76116c51878fb2a7ffbc7f68814bc53ecde6d5696a6ee4442",
-  "size": 2449898
+  "file": "Afterburn-DEV-0.5.0.apk",
+  "sha256": "a70dd52528be143dad92ddab269e5b8e7cb5cc17d2373f38ee30137b3156b6b2",
+  "size": 2466282
 }
