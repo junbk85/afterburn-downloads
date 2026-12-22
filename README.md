@@ -1,5 +1,3 @@
 # Afterburn Cinema
 
-Download page for the Afterburn Cinema TV app.
-
-Newest version: [afterburn.apk](https://github.com/junbk85/afterburn-downloads/raw/main/afterburn.apk)
+Test versions of the Afterburn Cinema TV app. There is no public release yet.
