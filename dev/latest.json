@@ -1,10 +1,12 @@
 {
-  "versionCode": 4,
-  "versionName": "0.4.0 DEV",
+  "versionCode": 5,
+  "versionName": "0.4.1 DEV",
   "notes": [
-    "First developer version"
+    "Shows what's on now and next",
+    "New TV guide setting",
+    "Channel list no longer covers the info panel"
   ],
-  "file": "Afterburn-DEV-0.4.0.apk",
-  "sha256": "aac62b0df0afca17f99f58af6aa1fffe47c41170e2c445c697bf758999a2f77c",
-  "size": 2416446
+  "file": "Afterburn-DEV-0.4.1.apk",
+  "sha256": "963c86b7c68f6b3cc6afde7723bcd247109b827496510346c442c3bfa115dd3f",
+  "size": 2444094
 }
