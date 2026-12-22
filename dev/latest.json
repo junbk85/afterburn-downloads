@@ -1,12 +1,12 @@
 {
-  "versionCode": 8,
-  "versionName": "0.5.0 DEV",
+  "versionCode": 9,
+  "versionName": "0.6.0 DEV",
   "notes": [
-    "Shows: seasons, episodes and continue watching",
-    "The next episode plays by itself",
-    "Hold OK on an episode to mark it watched"
+    "Movie and show pages with a description",
+    "Choose your provider or your add-on",
+    "Audio and subtitle choices in the player"
   ],
-  "file": "Afterburn-DEV-0.5.0.apk",
-  "sha256": "a70dd52528be143dad92ddab269e5b8e7cb5cc17d2373f38ee30137b3156b6b2",
-  "size": 2466282
+  "file": "Afterburn-DEV-0.6.0.apk",
+  "sha256": "6ab3a24736bf46a2419395e504c5a4e0c72f8b9ae8485e3b04907a4e991055b3",
+  "size": 2607768
 }
