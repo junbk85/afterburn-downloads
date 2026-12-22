@@ -1,10 +1,12 @@
 {
-  "versionCode": 20,
-  "versionName": "0.13.1 DEV",
+  "versionCode": 21,
+  "versionName": "0.14.0 DEV",
   "notes": [
-    "ESPN, Fox Sports 1 and other sports channels are recognized under every common name"
+    "Team rosters and athlete pages with photos, stats and awards",
+    "Fighter photos on Fight Night and boxing",
+    "Follow an athlete in the Family Garage"
   ],
-  "file": "Afterburn-DEV-0.13.1.apk",
-  "sha256": "353b9d175b3ba19ca7600d8e720e48f408d141f6b6fa8667c67ae1a408f841f7",
-  "size": 2961300
+  "file": "Afterburn-DEV-0.14.0.apk",
+  "sha256": "26c8d95032d3a7d73d79cddd0ff39ce5f346cb01ad7615f3225644fc294b4752",
+  "size": 2977684
 }
