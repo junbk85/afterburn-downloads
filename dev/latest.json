@@ -1,12 +1,12 @@
 {
-  "versionCode": 25,
-  "versionName": "0.18.0 DEV",
+  "versionCode": 26,
+  "versionName": "0.19.0 DEV",
   "notes": [
-    "New Movies and Shows pages",
-    "Faster on lighter boxes such as the Formuler",
-    "Adapts to each device by itself (Settings, Speed)"
+    "Fix for the crash in Movies and Shows",
+    "Dolby and DTS sound on boxes that could not play it",
+    "Lighter boxes start out fast right away"
   ],
-  "file": "Afterburn-DEV-0.18.0.apk",
-  "sha256": "026abfede362a383e73eed27934071d02e2b141bb8419fc9f6f0c610042e3b8b",
-  "size": 7105603
+  "file": "Afterburn-DEV-0.19.0.apk",
+  "sha256": "45037f2cdec665677d5f489bdfa89c13633c247c9126d9b8f7b7dd71e7a244f3",
+  "size": 9831672
 }
