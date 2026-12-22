@@ -1,10 +1,13 @@
 {
-  "versionCode": 27,
-  "versionName": "0.19.1 DEV",
+  "versionCode": 28,
+  "versionName": "0.20.0 DEV",
   "notes": [
-    "Movies and Shows no longer crash: the real cause was found and fixed"
+    "Movies and Shows redrawn to match your pictures",
+    "New sections: IMAX, Dolby Vision, Atmos, 70mm, 4K HDR series, Prestige drama, Mini-series",
+    "Badges show the real formats found in your links",
+    "Details and tech specs button, and Settings and Search beside the clock"
   ],
-  "file": "Afterburn-DEV-0.19.1.apk",
-  "sha256": "38ceec424ae278d6a294f5faac7972ef5e6ece0710c6260108dbb64ab7514a12",
-  "size": 9831672
+  "file": "Afterburn-DEV-0.20.0.apk",
+  "sha256": "b1955167ed8e909da53fa0a27642f2ecd6231a4c11aa444ea29c9e911d9f8cfe",
+  "size": 9986776
 }
