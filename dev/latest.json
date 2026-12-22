@@ -1,14 +1,12 @@
 {
-  "versionCode": 23,
-  "versionName": "0.16.0 DEV",
+  "versionCode": 24,
+  "versionName": "0.17.0 DEV",
   "notes": [
-    "Fixed the freeze and crash during movies",
-    "Rosters are split by position",
-    "Player stats fit the position, such as rushing and receiving for running backs",
-    "No more gap at the start of the TV guide",
-    "Shorter channel names in Sports"
+    "Your new intro video (any button skips it)",
+    "The new live TV player",
+    "Intro video can be turned off in Settings"
   ],
-  "file": "Afterburn-DEV-0.16.0.apk",
-  "sha256": "3732cb640b27737f0f64806de1efba1d28db0fa04147c9a083203c70c04bfa7d",
-  "size": 4193671
+  "file": "Afterburn-DEV-0.17.0.apk",
+  "sha256": "b2a330b99a615e4f257d393a469194af2a15c9051059565e576390cfecb9d213",
+  "size": 6855399
 }
