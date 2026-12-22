@@ -1,13 +1,12 @@
 {
-  "versionCode": 15,
-  "versionName": "0.10.0 DEV",
+  "versionCode": 16,
+  "versionName": "0.10.1 DEV",
   "notes": [
-    "New movie player: blade, race car timeline, cast row",
-    "New Live TV dashboard with the round gauge",
-    "Back asks Exit or Cancel. More subtitles to choose from",
-    "Back from an actor returns to your movie"
+    "Subtitles from OpenSubtitles load more reliably",
+    "If one doesn't load, the next is tried and the reason is shown",
+    "Full subtitles are used instead of Forced ones"
   ],
-  "file": "Afterburn-DEV-0.10.0.apk",
-  "sha256": "f35de5a87650847224ec6df3f759f89cb04f54d9e2861f9e132073f4c8191903",
-  "size": 2706068
+  "file": "Afterburn-DEV-0.10.1.apk",
+  "sha256": "1023d4bddbfa148c2ddb39d50827b8cc3372450d40a209507e8a5bc6a86474c4",
+  "size": 2706064
 }
