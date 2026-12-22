@@ -1,12 +1,12 @@
 {
-  "versionCode": 18,
-  "versionName": "0.12.0 DEV",
+  "versionCode": 19,
+  "versionName": "0.13.0 DEV",
   "notes": [
-    "New: Circuits, 24/7 channels made from your own movies",
-    "New TV guide with a timetable, or keep the simple list",
-    "Reminders, live preview, and Start from Lap 1"
+    "New: Sports, with live games ranked and matched to your channels",
+    "Fight Night, Boxing and the Family Garage",
+    "Red Line Alerts when your team's game gets close"
   ],
-  "file": "Afterburn-DEV-0.12.0.apk",
-  "sha256": "c731b25db58524e401472ca6ee25e80a76f0932cd4d477004fbc65e62c3f98aa",
-  "size": 2825344
+  "file": "Afterburn-DEV-0.13.0.apk",
+  "sha256": "fbc9f432c4a2f95f1a92c6b6ad6c2033168e139f8cdaa84c856786c64a6fdf14",
+  "size": 2961300
 }
