@@ -1,13 +1,11 @@
 {
-  "versionCode": 6,
-  "versionName": "0.4.2 DEV",
+  "versionCode": 7,
+  "versionName": "0.4.3 DEV",
   "notes": [
-    "Move your groups: hold OK on a group",
-    "Updates pop up on screen and install properly",
-    "Shows what's on now and next",
-    "Dividers no longer show as channels on Home"
+    "Clean movie names",
+    "First update to arrive through the app"
   ],
-  "file": "Afterburn-DEV-0.4.2.apk",
-  "sha256": "8706a8529385076c0a020b1ae348415e3ba2d0953275d4f413115926db1e9399",
-  "size": 2444638
+  "file": "Afterburn-DEV-0.4.3.apk",
+  "sha256": "75e9f5e841077aa76116c51878fb2a7ffbc7f68814bc53ecde6d5696a6ee4442",
+  "size": 2449898
 }
