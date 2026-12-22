@@ -1,13 +1,13 @@
 {
-  "versionCode": 10,
-  "versionName": "0.7.0 DEV",
+  "versionCode": 11,
+  "versionName": "0.8.0 DEV",
   "notes": [
-    "Collections: Martial Arts, Wrestling, Franchises, Studios, Streaming",
-    "New titles are sorted into genres and collections by themselves",
-    "Trending and genre lists for TV shows",
-    "YOURS marks what your provider has"
+    "Movies and Shows open on collections",
+    "Your provider's lists are now under Your provider",
+    "Collections open much faster",
+    "Hold OK on a tile to add or remove it"
   ],
-  "file": "Afterburn-DEV-0.7.0.apk",
-  "sha256": "308f4af238077f24d120205cf677d080a4d9e633dcbeed0a6f1930f3b3606e64",
-  "size": 2640536
+  "file": "Afterburn-DEV-0.8.0.apk",
+  "sha256": "bc22d076225bcc55035f77b4ddabba3fc6415c20eb1dc5bab6fb46bfaf36fa2b",
+  "size": 2640540
 }
