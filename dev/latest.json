@@ -1,12 +1,12 @@
 {
-  "versionCode": 24,
-  "versionName": "0.17.0 DEV",
+  "versionCode": 25,
+  "versionName": "0.18.0 DEV",
   "notes": [
-    "Your new intro video (any button skips it)",
-    "The new live TV player",
-    "Intro video can be turned off in Settings"
+    "New Movies and Shows pages",
+    "Faster on lighter boxes such as the Formuler",
+    "Adapts to each device by itself (Settings, Speed)"
   ],
-  "file": "Afterburn-DEV-0.17.0.apk",
-  "sha256": "b2a330b99a615e4f257d393a469194af2a15c9051059565e576390cfecb9d213",
-  "size": 6855399
+  "file": "Afterburn-DEV-0.18.0.apk",
+  "sha256": "026abfede362a383e73eed27934071d02e2b141bb8419fc9f6f0c610042e3b8b",
+  "size": 7105603
 }
