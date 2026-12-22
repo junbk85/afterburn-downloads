@@ -1,14 +1,14 @@
 {
-  "versionCode": 22,
-  "versionName": "0.15.0 DEV",
+  "versionCode": 23,
+  "versionName": "0.16.0 DEV",
   "notes": [
-    "Your new app icon",
-    "Sports: upcoming games, standings and teams with rosters",
-    "Old games no longer show as live",
-    "Picture modes: Sharper, Sports, Movie and Vivid",
-    "College teams show their full names"
+    "Fixed the freeze and crash during movies",
+    "Rosters are split by position",
+    "Player stats fit the position, such as rushing and receiving for running backs",
+    "No more gap at the start of the TV guide",
+    "Shorter channel names in Sports"
   ],
-  "file": "Afterburn-DEV-0.15.0.apk",
-  "sha256": "ac21d1926d3c50a29bf1f5f635d0728db4be7faf7950487c69cfe0fb6c280e59",
-  "size": 4177259
+  "file": "Afterburn-DEV-0.16.0.apk",
+  "sha256": "3732cb640b27737f0f64806de1efba1d28db0fa04147c9a083203c70c04bfa7d",
+  "size": 4193671
 }
