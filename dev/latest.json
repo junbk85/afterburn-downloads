@@ -1,13 +1,13 @@
 {
-  "versionCode": 14,
-  "versionName": "0.9.0 DEV",
+  "versionCode": 15,
+  "versionName": "0.10.0 DEV",
   "notes": [
-    "Tabs for every link source, with quality badges",
-    "Cast portraits: press OK on an actor for their movies",
-    "Favorites: hold OK on any movie, show or channel",
-    "Faster Movies page. Move or hide your sections"
+    "New movie player: blade, race car timeline, cast row",
+    "New Live TV dashboard with the round gauge",
+    "Back asks Exit or Cancel. More subtitles to choose from",
+    "Back from an actor returns to your movie"
   ],
-  "file": "Afterburn-DEV-0.9.0.apk",
-  "sha256": "e3b8038e6d9e2327a63184848424e4495d543a582ff1016d5ff1961fb29ab8da",
-  "size": 2656920
+  "file": "Afterburn-DEV-0.10.0.apk",
+  "sha256": "f35de5a87650847224ec6df3f759f89cb04f54d9e2861f9e132073f4c8191903",
+  "size": 2706068
 }
