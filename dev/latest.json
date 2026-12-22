@@ -1,12 +1,13 @@
 {
-  "versionCode": 9,
-  "versionName": "0.6.0 DEV",
+  "versionCode": 10,
+  "versionName": "0.7.0 DEV",
   "notes": [
-    "Movie and show pages with a description",
-    "Choose your provider or your add-on",
-    "Audio and subtitle choices in the player"
+    "Collections: Martial Arts, Wrestling, Franchises, Studios, Streaming",
+    "New titles are sorted into genres and collections by themselves",
+    "Trending and genre lists for TV shows",
+    "YOURS marks what your provider has"
   ],
-  "file": "Afterburn-DEV-0.6.0.apk",
-  "sha256": "6ab3a24736bf46a2419395e504c5a4e0c72f8b9ae8485e3b04907a4e991055b3",
-  "size": 2607768
+  "file": "Afterburn-DEV-0.7.0.apk",
+  "sha256": "308f4af238077f24d120205cf677d080a4d9e633dcbeed0a6f1930f3b3606e64",
+  "size": 2640536
 }
