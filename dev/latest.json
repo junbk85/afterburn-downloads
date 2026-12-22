@@ -1,12 +1,12 @@
 {
-  "versionCode": 16,
-  "versionName": "0.10.1 DEV",
+  "versionCode": 18,
+  "versionName": "0.12.0 DEV",
   "notes": [
-    "Subtitles from OpenSubtitles load more reliably",
-    "If one doesn't load, the next is tried and the reason is shown",
-    "Full subtitles are used instead of Forced ones"
+    "New: Circuits, 24/7 channels made from your own movies",
+    "New TV guide with a timetable, or keep the simple list",
+    "Reminders, live preview, and Start from Lap 1"
   ],
-  "file": "Afterburn-DEV-0.10.1.apk",
-  "sha256": "1023d4bddbfa148c2ddb39d50827b8cc3372450d40a209507e8a5bc6a86474c4",
-  "size": 2706064
+  "file": "Afterburn-DEV-0.12.0.apk",
+  "sha256": "c731b25db58524e401472ca6ee25e80a76f0932cd4d477004fbc65e62c3f98aa",
+  "size": 2825344
 }
