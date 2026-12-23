@@ -1,11 +1,12 @@
 {
-  "versionCode": 30,
-  "versionName": "0.22.0 DEV",
+  "versionCode": 31,
+  "versionName": "0.23.0 DEV",
   "notes": [
-    "Back to the look you had before: the metal is gone",
-    "Everything else stays the same"
+    "Movies play at their own speed, so camera moves are smoother. Settings, Match frame rate",
+    "Fix voices that don't match lips: Sound later and Sound sooner in the Audio and Subtitles menu",
+    "Real movie logos on Home, Movies and title pages"
   ],
-  "file": "Afterburn-DEV-0.22.0.apk",
-  "sha256": "15b0df6a1f9af8da6916bfdd35d3579743985f1060d90354507d74f70206418a",
-  "size": 9986776
+  "file": "Afterburn-DEV-0.23.0.apk",
+  "sha256": "6533aaaa4d28cbeeddd1acdc09bce5eed950e1e2d6aca889a6d59cfbc9abdf4c",
+  "size": 10003164
 }
