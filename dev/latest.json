@@ -1,11 +1,11 @@
 {
-  "versionCode": 29,
-  "versionName": "0.21.0 DEV",
+  "versionCode": 30,
+  "versionName": "0.22.0 DEV",
   "notes": [
-    "A new metal look: brushed steel, chrome edges and red metal buttons",
-    "Both players are rebuilt in metal, with easier to read text"
+    "Back to the look you had before: the metal is gone",
+    "Everything else stays the same"
   ],
-  "file": "Afterburn-DEV-0.21.0.apk",
-  "sha256": "dae098227f1c84c9a5adbce73d822f214b5946a72f1e540c5153c6412c3a33d4",
-  "size": 10003160
+  "file": "Afterburn-DEV-0.22.0.apk",
+  "sha256": "15b0df6a1f9af8da6916bfdd35d3579743985f1060d90354507d74f70206418a",
+  "size": 9986776
 }
