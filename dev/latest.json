@@ -1,13 +1,12 @@
 {
-  "versionCode": 39,
-  "versionName": "0.28.1 DEV",
+  "versionCode": 40,
+  "versionName": "0.29.0 DEV",
   "notes": [
-    "Find a game: type a team, a fighter or a show and see its next games and your channels for them",
-    "Hide scores, with one press to show a single game, now in Find too",
-    "Fight Night: boxing, UFC and wrestling on one page with countdowns",
-    "Reminders 10 minutes before, and for games without a channel"
+    "Movie and show backgrounds are now sharp and full size",
+    "Sports: NFL, NBA, MLB, NHL, Soccer, Boxing and Fight Night. No college",
+    "Wrestling has its own section"
   ],
-  "file": "Afterburn-DEV-0.28.1.apk",
-  "sha256": "193be2d27f2b3762019f48873c3e7f8671fa4f70154ad709566374d012e5f752",
-  "size": 10039176
+  "file": "Afterburn-DEV-0.29.0.apk",
+  "sha256": "03cd10c092b46bd4dcaa1ece9079cadca135d6430197d4e5fb70e2952a43214f",
+  "size": 10039180
 }
