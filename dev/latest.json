@@ -1,11 +1,11 @@
 {
-  "versionCode": 32,
-  "versionName": "0.24.0 DEV",
+  "versionCode": 33,
+  "versionName": "0.25.0 DEV",
   "notes": [
-    "Copy my setup: share your keys with one code, in Settings",
-    "Codes stop after 30 days, or when you turn them off"
+    "Share everything with one code: playlist, keys and add-ons",
+    "Copy my setup is in Settings"
   ],
-  "file": "Afterburn-DEV-0.24.0.apk",
-  "sha256": "b276a813daa54add0011c6f4e46c4fc35699e2dc7d470e9aa63500b4409ed254",
-  "size": 10003160
+  "file": "Afterburn-DEV-0.25.0.apk",
+  "sha256": "885fcc2f46c7c9866ce06575a50ec46f1f34c917130702080f7c4abbe703f25a",
+  "size": 10003164
 }
