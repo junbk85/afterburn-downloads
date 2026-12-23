@@ -1,13 +1,13 @@
 {
-  "versionCode": 37,
-  "versionName": "0.27.0 DEV",
+  "versionCode": 38,
+  "versionName": "0.28.0 DEV",
   "notes": [
-    "Skip Intro, Skip Recap and Next Episode buttons on shows: press OK when one shows up",
-    "Settings has Skip intros: a button, by itself, or off",
-    "Copy my setup now brings favorites, teams, Continue Watching and circuits you made",
-    "Settings is easier to read and scrolls"
+    "Find a game: type a team, a fighter or a show and see its next games and your channels for them",
+    "Hide scores, with one press to show a single game",
+    "Fight Night: boxing, UFC and wrestling on one page with countdowns",
+    "Reminders 10 minutes before, and for games without a channel"
   ],
-  "file": "Afterburn-DEV-0.27.0.apk",
-  "sha256": "fe33941bde1cbf12b7d5d67b93b2e11d0fc3c7faaf4fc31ba3a39b32fcb16721",
-  "size": 10022796
+  "file": "Afterburn-DEV-0.28.0.apk",
+  "sha256": "76cb50a8fea124c6af8d21f7da984019904692a3177218a34cfa2c3f7af4027b",
+  "size": 10039180
 }
