@@ -1,13 +1,13 @@
 {
-  "versionCode": 38,
-  "versionName": "0.28.0 DEV",
+  "versionCode": 39,
+  "versionName": "0.28.1 DEV",
   "notes": [
     "Find a game: type a team, a fighter or a show and see its next games and your channels for them",
-    "Hide scores, with one press to show a single game",
+    "Hide scores, with one press to show a single game, now in Find too",
     "Fight Night: boxing, UFC and wrestling on one page with countdowns",
     "Reminders 10 minutes before, and for games without a channel"
   ],
-  "file": "Afterburn-DEV-0.28.0.apk",
-  "sha256": "76cb50a8fea124c6af8d21f7da984019904692a3177218a34cfa2c3f7af4027b",
-  "size": 10039180
+  "file": "Afterburn-DEV-0.28.1.apk",
+  "sha256": "193be2d27f2b3762019f48873c3e7f8671fa4f70154ad709566374d012e5f752",
+  "size": 10039176
 }
