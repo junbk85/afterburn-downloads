@@ -1,11 +1,11 @@
 {
-  "versionCode": 33,
-  "versionName": "0.25.0 DEV",
+  "versionCode": 34,
+  "versionName": "0.25.1 DEV",
   "notes": [
-    "Share everything with one code: playlist, keys and add-ons",
-    "Copy my setup is in Settings"
+    "Dolby Atmos no longer drops out when the TV changes speed to match a movie",
+    "Blu-ray Dolby Vision movies show in HDR on boxes that can't play that kind, instead of a black screen"
   ],
-  "file": "Afterburn-DEV-0.25.0.apk",
-  "sha256": "885fcc2f46c7c9866ce06575a50ec46f1f34c917130702080f7c4abbe703f25a",
-  "size": 10003164
+  "file": "Afterburn-DEV-0.25.1.apk",
+  "sha256": "907862ad8750266523341baeff1d66f4beba321b46d4aaf696245819def06885",
+  "size": 10003160
 }
