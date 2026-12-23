@@ -1,11 +1,13 @@
 {
-  "versionCode": 34,
-  "versionName": "0.25.1 DEV",
+  "versionCode": 36,
+  "versionName": "0.26.0 DEV",
   "notes": [
-    "Dolby Atmos no longer drops out when the TV changes speed to match a movie",
-    "Blu-ray Dolby Vision movies show in HDR on boxes that can't play that kind, instead of a black screen"
+    "Movie links that don't work are skipped: the next best one plays by itself",
+    "If a channel goes down, another copy of it from your playlist takes over",
+    "New Best first tab: the best link your TV and internet can play is on top",
+    "A video no longer starts by itself after you leave the app or pause it"
   ],
-  "file": "Afterburn-DEV-0.25.1.apk",
-  "sha256": "907862ad8750266523341baeff1d66f4beba321b46d4aaf696245819def06885",
-  "size": 10003160
+  "file": "Afterburn-DEV-0.26.0.apk",
+  "sha256": "6579de1d00f850cecf970cb16f96633923068a70969cddde9a6392324118c1be",
+  "size": 10022792
 }
