@@ -1,13 +1,13 @@
 {
-  "versionCode": 36,
-  "versionName": "0.26.0 DEV",
+  "versionCode": 37,
+  "versionName": "0.27.0 DEV",
   "notes": [
-    "Movie links that don't work are skipped: the next best one plays by itself",
-    "If a channel goes down, another copy of it from your playlist takes over",
-    "New Best first tab: the best link your TV and internet can play is on top",
-    "A video no longer starts by itself after you leave the app or pause it"
+    "Skip Intro, Skip Recap and Next Episode buttons on shows: press OK when one shows up",
+    "Settings has Skip intros: a button, by itself, or off",
+    "Copy my setup now brings favorites, teams, Continue Watching and circuits you made",
+    "Settings is easier to read and scrolls"
   ],
-  "file": "Afterburn-DEV-0.26.0.apk",
-  "sha256": "6579de1d00f850cecf970cb16f96633923068a70969cddde9a6392324118c1be",
-  "size": 10022792
+  "file": "Afterburn-DEV-0.27.0.apk",
+  "sha256": "fe33941bde1cbf12b7d5d67b93b2e11d0fc3c7faaf4fc31ba3a39b32fcb16721",
+  "size": 10022796
 }
