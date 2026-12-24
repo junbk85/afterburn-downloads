@@ -1,12 +1,12 @@
 {
-  "versionCode": 41,
-  "versionName": "0.30.0 DEV",
+  "versionCode": 42,
+  "versionName": "0.31.0 DEV",
   "notes": [
-    "Big movie page: full-screen art, logo, cast and one large Play button that picks the best link",
-    "The buttons and glow take the color of each poster",
-    "Premiere Night: a short start-lights show before 4K and IMAX movies. Any button skips it"
+    "A movie that keeps stopping switches to a smaller link and keeps your place",
+    "Backup playlist: add a second one in Settings, and it takes over when the main one is down",
+    "Report a problem: makes a code that tells Claude what went wrong, without your logins"
   ],
-  "file": "Afterburn-DEV-0.30.0.apk",
-  "sha256": "d34f24f4a1b0f9f94d1f90775371dbce10f4f4f8e802bac48a9362e6ece8b828",
-  "size": 10223916
+  "file": "Afterburn-DEV-0.31.0.apk",
+  "sha256": "d23942cdb108d6ec06fdac4c29ee88bffbb5bcc2dfbb948714814250e314de48",
+  "size": 10240300
 }
