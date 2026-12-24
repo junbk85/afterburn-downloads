@@ -1,12 +1,12 @@
 {
-  "versionCode": 40,
-  "versionName": "0.29.0 DEV",
+  "versionCode": 41,
+  "versionName": "0.30.0 DEV",
   "notes": [
-    "Movie and show backgrounds are now sharp and full size",
-    "Sports: NFL, NBA, MLB, NHL, Soccer, Boxing and Fight Night. No college",
-    "Wrestling has its own section"
+    "Big movie page: full-screen art, logo, cast and one large Play button that picks the best link",
+    "The buttons and glow take the color of each poster",
+    "Premiere Night: a short start-lights show before 4K and IMAX movies. Any button skips it"
   ],
-  "file": "Afterburn-DEV-0.29.0.apk",
-  "sha256": "03cd10c092b46bd4dcaa1ece9079cadca135d6430197d4e5fb70e2952a43214f",
-  "size": 10039180
+  "file": "Afterburn-DEV-0.30.0.apk",
+  "sha256": "d34f24f4a1b0f9f94d1f90775371dbce10f4f4f8e802bac48a9362e6ece8b828",
+  "size": 10223916
 }
