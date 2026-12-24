@@ -1,11 +1,13 @@
 {
-  "versionCode": 43,
-  "versionName": "0.32.0 DEV",
+  "versionCode": 44,
+  "versionName": "0.32.1 DEV",
   "notes": [
-    "Red Zone: in Sports, it watches the live games and moves to the one getting close",
-    "Start Over: press Right on a channel to go back to the beginning, if your provider keeps recordings"
+    "Picking a channel group fills in every row right away",
+    "The small picture always matches the channel it names",
+    "Shows that have ended move on by themselves",
+    "Messages no longer cover menus"
   ],
-  "file": "Afterburn-DEV-0.32.0.apk",
-  "sha256": "0aea2be1eab9622f738a0585599c04fa7d2cbf91f8bff30fa1713bc37e75be03",
+  "file": "Afterburn-DEV-0.32.1.apk",
+  "sha256": "979e38c2bb96c88882db64ba5efe5f7964767bd34d1f07c4f3aaabdfa7a7b4f9",
   "size": 10240404
 }
