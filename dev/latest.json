@@ -1,12 +1,11 @@
 {
-  "versionCode": 42,
-  "versionName": "0.31.0 DEV",
+  "versionCode": 43,
+  "versionName": "0.32.0 DEV",
   "notes": [
-    "A movie that keeps stopping switches to a smaller link and keeps your place",
-    "Backup playlist: add a second one in Settings, and it takes over when the main one is down",
-    "Report a problem: makes a code that tells Claude what went wrong, without your logins"
+    "Red Zone: in Sports, it watches the live games and moves to the one getting close",
+    "Start Over: press Right on a channel to go back to the beginning, if your provider keeps recordings"
   ],
-  "file": "Afterburn-DEV-0.31.0.apk",
-  "sha256": "d23942cdb108d6ec06fdac4c29ee88bffbb5bcc2dfbb948714814250e314de48",
-  "size": 10240300
+  "file": "Afterburn-DEV-0.32.0.apk",
+  "sha256": "0aea2be1eab9622f738a0585599c04fa7d2cbf91f8bff30fa1713bc37e75be03",
+  "size": 10240404
 }
