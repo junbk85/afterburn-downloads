@@ -1,12 +1,11 @@
 {
-  "versionCode": 46,
-  "versionName": "0.34.0 DEV",
+  "versionCode": 47,
+  "versionName": "0.35.0 DEV",
   "notes": [
-    "Badges on every movie and TV show link: 4K, Dolby Vision, Atmos, Remux and more",
-    "File size now has its own spot at the end of each link",
-    "Settings, Badges: pick Elite, Afterburn red, or your own badge link"
+    "Network logos on movie and TV show posters",
+    "Badges on the big movie page"
   ],
-  "file": "Afterburn-DEV-0.34.0.apk",
-  "sha256": "df60661df5293157f6891f2fbf2f196adc2c4650b9dda5f3e7840e4c455efea0",
+  "file": "Afterburn-DEV-0.35.0.apk",
+  "sha256": "b4104462f77fdcad218ba309ea2d987bf00444ec4182ae04b3636a678f083e30",
   "size": 10273168
 }
