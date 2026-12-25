@@ -1,10 +1,12 @@
 {
-  "versionCode": 52,
-  "versionName": "0.37.2 DEV",
+  "versionCode": 54,
+  "versionName": "0.38.1 DEV",
   "notes": [
-    "Home shows real channels in the two small cards, with clean names, instead of the provider's section titles."
+    "New sports player with a live score card",
+    "Shows the score on channels with a game on",
+    "Game, Record, Multiview, Pin score, More and Quick Channels come next"
   ],
-  "file": "Afterburn-DEV-0.37.2.apk",
-  "sha256": "affb6d40b475ccdf6185269c7ff5ece4b0fa4355ec57e8808305df2c27a35361",
-  "size": 10305940
+  "file": "Afterburn-DEV-0.38.1.apk",
+  "sha256": "8c52d5a577c196ffe87e64e1df03c326dae469924bf11d4cf601d3deb21dfde9",
+  "size": 11215505
 }
