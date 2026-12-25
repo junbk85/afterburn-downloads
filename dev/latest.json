@@ -1,12 +1,11 @@
 {
-  "versionCode": 50,
-  "versionName": "0.37.0 DEV",
+  "versionCode": 51,
+  "versionName": "0.37.1 DEV",
   "notes": [
-    "Extra TV guide: channels your provider has no guide for are filled in from a free guide. It is in Settings.",
-    "Watch Now beside a show plays it right away.",
-    "Fixes on the show page: no more dead buttons when a show has no episodes, and Back works all the way out after opening an actor."
+    "EPIX Hits and EPIX 2 show the right movies in the guide.",
+    "It says the guide is loading while it loads."
   ],
-  "file": "Afterburn-DEV-0.37.0.apk",
-  "sha256": "0c1bfd85d6b86ce766292f4f3cbd10ec5ed88848516c7c93dbecc1f3156ec303",
+  "file": "Afterburn-DEV-0.37.1.apk",
+  "sha256": "98a87d7e4826a92fa904a928dad0ef42dcd9849f06574170faa1b2ea0df320bf",
   "size": 10305940
 }
