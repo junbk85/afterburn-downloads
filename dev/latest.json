@@ -1,12 +1,11 @@
 {
-  "versionCode": 54,
-  "versionName": "0.38.1 DEV",
+  "versionCode": 55,
+  "versionName": "0.38.2 DEV",
   "notes": [
-    "New sports player with a live score card",
-    "Shows the score on channels with a game on",
-    "Game, Record, Multiview, Pin score, More and Quick Channels come next"
+    "Score card on every channel that carries a game, and it shows faster",
+    "Bigger score card, bar and buttons"
   ],
-  "file": "Afterburn-DEV-0.38.1.apk",
-  "sha256": "8c52d5a577c196ffe87e64e1df03c326dae469924bf11d4cf601d3deb21dfde9",
+  "file": "Afterburn-DEV-0.38.2.apk",
+  "sha256": "af4c455727b02debc61b5d8203799ee43c59516dd4ee818061b4d5c8e9b048a9",
   "size": 11215505
 }
