@@ -1,13 +1,12 @@
 {
-  "versionCode": 48,
-  "versionName": "0.36.0 DEV",
+  "versionCode": 49,
+  "versionName": "0.36.1 DEV",
   "notes": [
-    "Big page for TV shows, and Continue Watching on Home",
-    "Next episode card, and a New Episode sign on shows you follow",
-    "Sleep timer: press Back while watching",
-    "Hold OK on a poster for more from that network"
+    "TV shows now show the actors, with their pictures. Press Down from the buttons, and OK on an actor opens their movies.",
+    "Yellow buttons have black words, so you can read them.",
+    "Small network logos such as AMC are bigger."
   ],
-  "file": "Afterburn-DEV-0.36.0.apk",
-  "sha256": "de38028811ae0c1b92304669369df509dc511a46e135a49fd4685d49491dd44f",
+  "file": "Afterburn-DEV-0.36.1.apk",
+  "sha256": "7d3612d6921499f6c8ab190bb5bdc6e1b50ddd7155341549fc3df5b954e6419b",
   "size": 10289552
 }
