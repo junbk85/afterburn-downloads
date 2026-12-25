@@ -1,12 +1,12 @@
 {
-  "versionCode": 49,
-  "versionName": "0.36.1 DEV",
+  "versionCode": 50,
+  "versionName": "0.37.0 DEV",
   "notes": [
-    "TV shows now show the actors, with their pictures. Press Down from the buttons, and OK on an actor opens their movies.",
-    "Yellow buttons have black words, so you can read them.",
-    "Small network logos such as AMC are bigger."
+    "Extra TV guide: channels your provider has no guide for are filled in from a free guide. It is in Settings.",
+    "Watch Now beside a show plays it right away.",
+    "Fixes on the show page: no more dead buttons when a show has no episodes, and Back works all the way out after opening an actor."
   ],
-  "file": "Afterburn-DEV-0.36.1.apk",
-  "sha256": "7d3612d6921499f6c8ab190bb5bdc6e1b50ddd7155341549fc3df5b954e6419b",
-  "size": 10289552
+  "file": "Afterburn-DEV-0.37.0.apk",
+  "sha256": "0c1bfd85d6b86ce766292f4f3cbd10ec5ed88848516c7c93dbecc1f3156ec303",
+  "size": 10305940
 }
