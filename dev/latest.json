@@ -1,14 +1,12 @@
 {
-  "versionCode": 45,
-  "versionName": "0.33.0 DEV",
+  "versionCode": 46,
+  "versionName": "0.34.0 DEV",
   "notes": [
-    "Movies start without stopping: the TV changes its picture mode before the movie begins",
-    "Premiere Night runs straight into the movie",
-    "Trailer button. Hold OK for more videos",
-    "Play passes over tiny files that say 4K",
-    "See when a movie ends, and every movie of its series"
+    "Badges on every movie and TV show link: 4K, Dolby Vision, Atmos, Remux and more",
+    "File size now has its own spot at the end of each link",
+    "Settings, Badges: pick Elite, Afterburn red, or your own badge link"
   ],
-  "file": "Afterburn-DEV-0.33.0.apk",
-  "sha256": "9b3069a9313bfdc29f8e047610a3105feb2847c793cef6f465ac8b4ef94181f4",
-  "size": 10256784
+  "file": "Afterburn-DEV-0.34.0.apk",
+  "sha256": "df60661df5293157f6891f2fbf2f196adc2c4650b9dda5f3e7840e4c455efea0",
+  "size": 10273168
 }
