@@ -1,11 +1,13 @@
 {
-  "versionCode": 47,
-  "versionName": "0.35.0 DEV",
+  "versionCode": 48,
+  "versionName": "0.36.0 DEV",
   "notes": [
-    "Network logos on movie and TV show posters",
-    "Badges on the big movie page"
+    "Big page for TV shows, and Continue Watching on Home",
+    "Next episode card, and a New Episode sign on shows you follow",
+    "Sleep timer: press Back while watching",
+    "Hold OK on a poster for more from that network"
   ],
-  "file": "Afterburn-DEV-0.35.0.apk",
-  "sha256": "b4104462f77fdcad218ba309ea2d987bf00444ec4182ae04b3636a678f083e30",
-  "size": 10273168
+  "file": "Afterburn-DEV-0.36.0.apk",
+  "sha256": "de38028811ae0c1b92304669369df509dc511a46e135a49fd4685d49491dd44f",
+  "size": 10289552
 }
