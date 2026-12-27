@@ -1,11 +1,12 @@
 {
-  "versionCode": 63,
-  "versionName": "0.43.0 DEV",
+  "versionCode": 64,
+  "versionName": "0.44.0 DEV",
   "notes": [
-    "Recording: record what you watch, or pick a show in the guide to record later",
-    "Recordings are under Favorites"
+    "The Game panel opens with everything in it, without waiting for the score delay",
+    "Fix channel: correct the game on a channel (three dots)",
+    "Two teams in the same color can be told apart"
   ],
-  "file": "Afterburn-DEV-0.43.0.apk",
-  "sha256": "e168a991bdc89975911fb953afa6ee43a1bf139f2a32fbbb530a5fd248edc0e4",
+  "file": "Afterburn-DEV-0.44.0.apk",
+  "sha256": "792d02c745cd9fb2d9532a89ae428ab3c21b53b74ea9525d1dd33a79c92b96f6",
   "size": 12219370
 }
