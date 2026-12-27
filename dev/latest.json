@@ -1,11 +1,12 @@
 {
-  "versionCode": 57,
-  "versionName": "0.38.4 DEV",
+  "versionCode": 58,
+  "versionName": "0.39.0 DEV",
   "notes": [
-    "Circuits: reminders follow their movie when the line-up changes",
-    "Circuits: a movie your provider dropped is skipped, and a deleted circuit stays deleted"
+    "The Game button works: plays, stats, top players, table and win chance over the video",
+    "UFC nights show the fight list, and boxing has its own card",
+    "The old bar no longer flashes before the sports player"
   ],
-  "file": "Afterburn-DEV-0.38.4.apk",
-  "sha256": "df1b52295e1c1d544fd7f808f79e2a281dadb78186b35fe686c8061272c2eb02",
-  "size": 11215505
+  "file": "Afterburn-DEV-0.39.0.apk",
+  "sha256": "2b9d173b1ee0b1f8797d7c49a15120f804e4bad5cdc960bde36d434ca9b9562a",
+  "size": 11422901
 }
