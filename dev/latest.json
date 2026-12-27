@@ -1,13 +1,11 @@
 {
-  "versionCode": 59,
-  "versionName": "0.40.0 DEV",
+  "versionCode": 60,
+  "versionName": "0.40.1 DEV",
   "notes": [
-    "The new player is now on every live channel; the old red bar is gone",
-    "The three dots work: hide scores, score delay, sleep timer, report a problem",
-    "Pin score works: up to three games stay in the corner on other channels and movies",
-    "Coming back to a game shows its score card right away"
+    "The old red bar is back on regular channels",
+    "The new player is only for sports: sports channels, sports shows and any channel with a live game"
   ],
-  "file": "Afterburn-DEV-0.40.0.apk",
-  "sha256": "8f7a16a030bbed24fe8e82b9333b491935493f76596bd98af06423fdd2ef461b",
-  "size": 11422949
+  "file": "Afterburn-DEV-0.40.1.apk",
+  "sha256": "219738ee46cd1396e9a7952c2b740e4ab50018b16647c77f45a9e75983c1ed98",
+  "size": 11422945
 }
