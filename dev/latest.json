@@ -1,11 +1,11 @@
 {
-  "versionCode": 62,
-  "versionName": "0.42.0 DEV",
+  "versionCode": 63,
+  "versionName": "0.43.0 DEV",
   "notes": [
-    "Five new looks for Home: Velocity, Aero, Obsidian, Abyss and Relic. Pick one in Settings, Look of Home",
-    "Your movies, and live TV, show through the glass"
+    "Recording: record what you watch, or pick a show in the guide to record later",
+    "Recordings are under Favorites"
   ],
-  "file": "Afterburn-DEV-0.42.0.apk",
-  "sha256": "519f9a27dd768454646716668a34cea508cb4b35bfef5b5b8e2fd3c3f579e213",
-  "size": 12202598
+  "file": "Afterburn-DEV-0.43.0.apk",
+  "sha256": "e168a991bdc89975911fb953afa6ee43a1bf139f2a32fbbb530a5fd248edc0e4",
+  "size": 12219370
 }
