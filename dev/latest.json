@@ -1,15 +1,11 @@
 {
-  "versionCode": 61,
-  "versionName": "0.41.0 DEV",
+  "versionCode": 62,
+  "versionName": "0.42.0 DEV",
   "notes": [
-    "Scores are showing again, and there is a Backups button like Nuvio's",
-    "Quick Channels: press Down for recent channels, favorites and live games",
-    "Game Recap: catch up on a game when you come in late",
-    "One search for everything, at the top of Home",
-    "Your teams' games today on Home",
-    "Copies of a channel share one line"
+    "Five new looks for Home: Velocity, Aero, Obsidian, Abyss and Relic. Pick one in Settings, Look of Home",
+    "Your movies, and live TV, show through the glass"
   ],
-  "file": "Afterburn-DEV-0.41.0.apk",
-  "sha256": "a8f2797a83b41e051036cc6b006317efe058179424a934ce191997e46a878547",
-  "size": 11472273
+  "file": "Afterburn-DEV-0.42.0.apk",
+  "sha256": "519f9a27dd768454646716668a34cea508cb4b35bfef5b5b8e2fd3c3f579e213",
+  "size": 12202598
 }
