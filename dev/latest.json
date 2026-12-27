@@ -1,12 +1,13 @@
 {
-  "versionCode": 58,
-  "versionName": "0.39.0 DEV",
+  "versionCode": 59,
+  "versionName": "0.40.0 DEV",
   "notes": [
-    "The Game button works: plays, stats, top players, table and win chance over the video",
-    "UFC nights show the fight list, and boxing has its own card",
-    "The old bar no longer flashes before the sports player"
+    "The new player is now on every live channel; the old red bar is gone",
+    "The three dots work: hide scores, score delay, sleep timer, report a problem",
+    "Pin score works: up to three games stay in the corner on other channels and movies",
+    "Coming back to a game shows its score card right away"
   ],
-  "file": "Afterburn-DEV-0.39.0.apk",
-  "sha256": "2b9d173b1ee0b1f8797d7c49a15120f804e4bad5cdc960bde36d434ca9b9562a",
-  "size": 11422901
+  "file": "Afterburn-DEV-0.40.0.apk",
+  "sha256": "8f7a16a030bbed24fe8e82b9333b491935493f76596bd98af06423fdd2ef461b",
+  "size": 11422949
 }
