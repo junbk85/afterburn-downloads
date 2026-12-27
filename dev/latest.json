@@ -1,11 +1,15 @@
 {
-  "versionCode": 60,
-  "versionName": "0.40.1 DEV",
+  "versionCode": 61,
+  "versionName": "0.41.0 DEV",
   "notes": [
-    "The old red bar is back on regular channels",
-    "The new player is only for sports: sports channels, sports shows and any channel with a live game"
+    "Scores are showing again, and there is a Backups button like Nuvio's",
+    "Quick Channels: press Down for recent channels, favorites and live games",
+    "Game Recap: catch up on a game when you come in late",
+    "One search for everything, at the top of Home",
+    "Your teams' games today on Home",
+    "Copies of a channel share one line"
   ],
-  "file": "Afterburn-DEV-0.40.1.apk",
-  "sha256": "219738ee46cd1396e9a7952c2b740e4ab50018b16647c77f45a9e75983c1ed98",
-  "size": 11422945
+  "file": "Afterburn-DEV-0.41.0.apk",
+  "sha256": "a8f2797a83b41e051036cc6b006317efe058179424a934ce191997e46a878547",
+  "size": 11472273
 }
