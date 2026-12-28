@@ -1,11 +1,12 @@
 {
-  "versionCode": 65,
-  "versionName": "0.45.0 DEV",
+  "versionCode": 66,
+  "versionName": "0.46.0 DEV",
   "notes": [
-    "The looks now cover every page: Movies, Shows, Live TV, Sports, the player and more",
-    "Settings, Look of the app"
+    "Franchise Universe: every movie in a series in story order or release order, with what you've watched and what's next",
+    "Director's Vault: a page for each director with their movies, their story and their style",
+    "Movies has a new Directors tab, and the director is the first face on a movie's page"
   ],
-  "file": "Afterburn-DEV-0.45.0.apk",
-  "sha256": "5a9f67b7f4cc213e04729027d80f6970fd14246a920b663c0045d7d870d58273",
-  "size": 12219370
+  "file": "Afterburn-DEV-0.46.0.apk",
+  "sha256": "c3d2e2bd7dd71dfc39c7ef7d7ebfd5fad2d6bca7091467eef764635602f44135",
+  "size": 12235754
 }
