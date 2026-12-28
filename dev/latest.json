@@ -1,12 +1,11 @@
 {
-  "versionCode": 64,
-  "versionName": "0.44.0 DEV",
+  "versionCode": 65,
+  "versionName": "0.45.0 DEV",
   "notes": [
-    "The Game panel opens with everything in it, without waiting for the score delay",
-    "Fix channel: correct the game on a channel (three dots)",
-    "Two teams in the same color can be told apart"
+    "The looks now cover every page: Movies, Shows, Live TV, Sports, the player and more",
+    "Settings, Look of the app"
   ],
-  "file": "Afterburn-DEV-0.44.0.apk",
-  "sha256": "792d02c745cd9fb2d9532a89ae428ab3c21b53b74ea9525d1dd33a79c92b96f6",
+  "file": "Afterburn-DEV-0.45.0.apk",
+  "sha256": "5a9f67b7f4cc213e04729027d80f6970fd14246a920b663c0045d7d870d58273",
   "size": 12219370
 }
