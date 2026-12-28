@@ -1,14 +1,13 @@
 {
-  "versionCode": 68,
-  "versionName": "0.48.0 DEV",
+  "versionCode": 69,
+  "versionName": "0.49.0 DEV",
   "notes": [
-    "The TV guide fills in faster, and starts loading before you open it",
-    "Franchises and Director's Vault are right after All Movies",
-    "Follow a director to hear about new movies",
-    "Play a franchise in order, with its series in the story",
-    "A Director's Cut button when a longer version is among the links"
+    "Tell me when it's out: press it on a movie that has no good link yet",
+    "Game Day: all of your teams' games in one place, next to Search on Home",
+    "Fight reminders: a countdown to the next card and a call before the main event",
+    "Tale of the Tape: two fighters face to face"
   ],
-  "file": "Afterburn-DEV-0.48.0.apk",
-  "sha256": "3304eab64c5be2d0e250ed73fe07b8e15e4fcdea6efab590e59c637ca11ca7a4",
-  "size": 12268522
+  "file": "Afterburn-DEV-0.49.0.apk",
+  "sha256": "e7a0e81a50905247818d07e197d02f8dfdbed3e00d4103f1529d3f22977520f9",
+  "size": 12301290
 }
