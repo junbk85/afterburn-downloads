@@ -1,12 +1,16 @@
 {
-  "versionCode": 70,
-  "versionName": "0.50.0 DEV",
+  "versionCode": 71,
+  "versionName": "0.51.0 DEV",
   "notes": [
-    "Voice search: press Search and say Denzel movies or Knicks game. OK still types",
-    "The Announcer greets you when the app opens. Turn it off in Settings",
-    "Kung Fu Theater: a new channel in Circuits with a host card before every movie"
+    "Tell Me When It's Out now shows on every movie that is only in theaters",
+    "Last night's highlights on Game Day",
+    "The Announcer has a natural voice and can greet anyone by name",
+    "Boxers get their record, reach and past fights",
+    "Copy my setup brings how your movies and live TV groups are arranged",
+    "Player pages: team logo, feet and inches, and the whole story",
+    "Internet speed test fixed"
   ],
-  "file": "Afterburn-DEV-0.50.0.apk",
-  "sha256": "c1d38dc3f2b3e866775f42e2723a49c380940356d5772969310a5938829d86b4",
-  "size": 12356218
+  "file": "Afterburn-DEV-0.51.0.apk",
+  "sha256": "4595c94247e967d3f11782309417986cba4e30a9fb345f098659157004744d37",
+  "size": 24560735
 }
