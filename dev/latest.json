@@ -1,12 +1,14 @@
 {
-  "versionCode": 67,
-  "versionName": "0.47.0 DEV",
+  "versionCode": 68,
+  "versionName": "0.48.0 DEV",
   "notes": [
-    "Pit Stop: see how a video is running, test your internet and switch links without stopping it",
-    "Night Rally: darker, warmer menus from 10 PM to 6 AM. Change the hours or turn it off in Settings",
-    "Rearview: the movies, episodes and channels you watched lately, next to Search on Home"
+    "The TV guide fills in faster, and starts loading before you open it",
+    "Franchises and Director's Vault are right after All Movies",
+    "Follow a director to hear about new movies",
+    "Play a franchise in order, with its series in the story",
+    "A Director's Cut button when a longer version is among the links"
   ],
-  "file": "Afterburn-DEV-0.47.0.apk",
-  "sha256": "131f63b3638f8c2dd2d9447312d502394f2777753e3adce4c7b98bac3a4df700",
-  "size": 12252138
+  "file": "Afterburn-DEV-0.48.0.apk",
+  "sha256": "3304eab64c5be2d0e250ed73fe07b8e15e4fcdea6efab590e59c637ca11ca7a4",
+  "size": 12268522
 }
