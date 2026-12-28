@@ -1,12 +1,12 @@
 {
-  "versionCode": 66,
-  "versionName": "0.46.0 DEV",
+  "versionCode": 67,
+  "versionName": "0.47.0 DEV",
   "notes": [
-    "Franchise Universe: every movie in a series in story order or release order, with what you've watched and what's next",
-    "Director's Vault: a page for each director with their movies, their story and their style",
-    "Movies has a new Directors tab, and the director is the first face on a movie's page"
+    "Pit Stop: see how a video is running, test your internet and switch links without stopping it",
+    "Night Rally: darker, warmer menus from 10 PM to 6 AM. Change the hours or turn it off in Settings",
+    "Rearview: the movies, episodes and channels you watched lately, next to Search on Home"
   ],
-  "file": "Afterburn-DEV-0.46.0.apk",
-  "sha256": "c3d2e2bd7dd71dfc39c7ef7d7ebfd5fad2d6bca7091467eef764635602f44135",
-  "size": 12235754
+  "file": "Afterburn-DEV-0.47.0.apk",
+  "sha256": "131f63b3638f8c2dd2d9447312d502394f2777753e3adce4c7b98bac3a4df700",
+  "size": 12252138
 }
