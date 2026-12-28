@@ -1,13 +1,12 @@
 {
-  "versionCode": 69,
-  "versionName": "0.49.0 DEV",
+  "versionCode": 70,
+  "versionName": "0.50.0 DEV",
   "notes": [
-    "Tell me when it's out: press it on a movie that has no good link yet",
-    "Game Day: all of your teams' games in one place, next to Search on Home",
-    "Fight reminders: a countdown to the next card and a call before the main event",
-    "Tale of the Tape: two fighters face to face"
+    "Voice search: press Search and say Denzel movies or Knicks game. OK still types",
+    "The Announcer greets you when the app opens. Turn it off in Settings",
+    "Kung Fu Theater: a new channel in Circuits with a host card before every movie"
   ],
-  "file": "Afterburn-DEV-0.49.0.apk",
-  "sha256": "e7a0e81a50905247818d07e197d02f8dfdbed3e00d4103f1529d3f22977520f9",
-  "size": 12301290
+  "file": "Afterburn-DEV-0.50.0.apk",
+  "sha256": "c1d38dc3f2b3e866775f42e2723a49c380940356d5772969310a5938829d86b4",
+  "size": 12356218
 }
