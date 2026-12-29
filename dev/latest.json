@@ -1,16 +1,13 @@
 {
-  "versionCode": 73,
-  "versionName": "0.53.0 DEV",
+  "versionCode": 74,
+  "versionName": "0.54.0 DEV",
   "notes": [
-    "Channels that freeze start again by themselves",
-    "Michael tells you about actors, directors and athletes, with 233 recorded stories",
-    "Ask who's in a movie, who directed it, when it comes out, how long it is",
-    "Tell me when it's out: movies in theaters and at home, and new episodes of shows",
-    "Remind me when the Knicks play",
-    "Goodnight, Michael: sleep timer and lower volume",
-    "Michael can say Suly"
+    "Ask Michael during a movie: who's that actor, go back 30 seconds, subtitles, how much is left",
+    "Movie night: three questions and he picks one movie",
+    "Sports desk: how your teams did, then the highlights",
+    "Trivia night for one to four players, 90 questions"
   ],
-  "file": "Afterburn-DEV-0.53.0.apk",
-  "sha256": "5ea2c4a9c569173c3bdfb31dbb45b4be982a42dbed17ac730695cafcfa7210da",
-  "size": 30018314
+  "file": "Afterburn-DEV-0.54.0.apk",
+  "sha256": "1e6bb331c2dc812f922dbc8dac25082d7d1780a41f4cf41fb03819264d0d0163",
+  "size": 30051082
 }
