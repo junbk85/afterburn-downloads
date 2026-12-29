@@ -1,11 +1,13 @@
 {
-  "versionCode": 83,
-  "versionName": "0.62.0 DEV",
+  "versionCode": 84,
+  "versionName": "0.63.0 DEV",
   "notes": [
-    "Ultra Max is in Shows too",
-    "Fixed: Sports no longer shows the last channel under the game"
+    "My Morning: Michael reads you the date, the weather, last night's results, today's games and what's new. It opens by itself the first time you start the app each morning.",
+    "Channel Doctor in Settings: learns which channels are fast, freeze or don't open, and puts the best copy first",
+    "Ask Michael about the weather, the date or the time",
+    "Ultra Max opens faster in Shows"
   ],
-  "file": "Afterburn-DEV-0.62.0.apk",
-  "sha256": "380d28a5f56ec0a5ca4cc0410ce2ff1e0c986ce6d0910bc986dc48655e8cce5b",
-  "size": 33706021
+  "file": "Afterburn-DEV-0.63.0.apk",
+  "sha256": "3554638eb007a5062348d74caa4b527862f4ea419489c2cc9ab57a520905de3a",
+  "size": 34070130
 }
