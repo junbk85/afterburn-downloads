@@ -1,11 +1,11 @@
 {
-  "versionCode": 82,
-  "versionName": "0.61.0 DEV",
+  "versionCode": 83,
+  "versionName": "0.62.0 DEV",
   "notes": [
-    "Fixed: channels freezing while playing",
-    "Changing channels lets go of the last one first, so the provider answers sooner"
+    "Ultra Max is in Shows too",
+    "Fixed: Sports no longer shows the last channel under the game"
   ],
-  "file": "Afterburn-DEV-0.61.0.apk",
-  "sha256": "3cf691a92f96fc8c0278459614b0e5fa35cc6775243d3c031a954f0ce7ad779a",
+  "file": "Afterburn-DEV-0.62.0.apk",
+  "sha256": "380d28a5f56ec0a5ca4cc0410ce2ff1e0c986ce6d0910bc986dc48655e8cce5b",
   "size": 33706021
 }
