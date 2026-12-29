@@ -1,11 +1,13 @@
 {
-  "versionCode": 86,
-  "versionName": "0.64.0 DEV",
+  "versionCode": 87,
+  "versionName": "0.65.0 DEV",
   "notes": [
-    "Player pages show stats: this season, whole career and the last 5 games",
-    "The team's logo stands behind the player"
+    "Sports has a LEAGUE tab: league leaders, the playoff race, league news and news on your teams",
+    "Every NFL, NBA, MLB and NHL team page has its whole season and its news",
+    "Ask Michael: who leads the NHL, are the Rangers in the playoffs, or Knicks schedule",
+    "The RED ZONE tab is no longer cut off"
   ],
-  "file": "Afterburn-DEV-0.64.0.apk",
-  "sha256": "54f5a5828b6d852435d926c09b67811163b3e05326b3697fda9dae64cdddf031",
-  "size": 34086514
+  "file": "Afterburn-DEV-0.65.0.apk",
+  "sha256": "587e6ff0a012177af58fa5857259f9d12ee044229f50a73caca45e34469a04ec",
+  "size": 34160616
 }
