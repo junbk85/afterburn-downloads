@@ -1,12 +1,16 @@
 {
-  "versionCode": 72,
-  "versionName": "0.52.0 DEV",
+  "versionCode": 73,
+  "versionName": "0.53.0 DEV",
   "notes": [
-    "Search is Michael now: ask for movies, actors, teams, scores, highlights and channels",
-    "Tell him how to narrow it down with play/pause: only the funny ones, from the 90s, under two hours",
-    "Settings, Search: talks back, quiet, or keyboard"
+    "Channels that freeze start again by themselves",
+    "Michael tells you about actors, directors and athletes, with 233 recorded stories",
+    "Ask who's in a movie, who directed it, when it comes out, how long it is",
+    "Tell me when it's out: movies in theaters and at home, and new episodes of shows",
+    "Remind me when the Knicks play",
+    "Goodnight, Michael: sleep timer and lower volume",
+    "Michael can say Suly"
   ],
-  "file": "Afterburn-DEV-0.52.0.apk",
-  "sha256": "5cc1b65b8ee085729a925dd9d040275795953c0f1e73b1484a05f1dcb818f39b",
-  "size": 28294948
+  "file": "Afterburn-DEV-0.53.0.apk",
+  "sha256": "5ea2c4a9c569173c3bdfb31dbb45b4be982a42dbed17ac730695cafcfa7210da",
+  "size": 30018314
 }
