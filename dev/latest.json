@@ -1,13 +1,11 @@
 {
-  "versionCode": 74,
-  "versionName": "0.54.0 DEV",
+  "versionCode": 75,
+  "versionName": "0.55.0 DEV",
   "notes": [
-    "Ask Michael during a movie: who's that actor, go back 30 seconds, subtitles, how much is left",
-    "Movie night: three questions and he picks one movie",
-    "Sports desk: how your teams did, then the highlights",
-    "Trivia night for one to four players, 90 questions"
+    "Top Players: bigger, closer faces and full names",
+    "Game stats are there the moment the panel opens, and update twice as often"
   ],
-  "file": "Afterburn-DEV-0.54.0.apk",
-  "sha256": "1e6bb331c2dc812f922dbc8dac25082d7d1780a41f4cf41fb03819264d0d0163",
+  "file": "Afterburn-DEV-0.55.0.apk",
+  "sha256": "0ac9e97ea584edbb6d0673cbba7533a44e2fced0914ed556b338cfead8fd7ce4",
   "size": 30051082
 }
