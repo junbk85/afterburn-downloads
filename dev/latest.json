@@ -1,12 +1,12 @@
 {
-  "versionCode": 88,
-  "versionName": "0.65.1 DEV",
+  "versionCode": 89,
+  "versionName": "0.66.0 DEV",
   "notes": [
-    "Breaking news across the top of Sports. Press OK to read it.",
-    "Fixed: a fight in front ran under the other cards",
-    "Channels that say No Event Scheduled are no longer shown as live fights"
+    "Breaking news is bigger, and everything below it moved down",
+    "News has video: open a story and press OK to watch",
+    "Changing channels skips part of the wait: the next channel's address is asked for ahead of time"
   ],
-  "file": "Afterburn-DEV-0.65.1.apk",
-  "sha256": "e46eb4c160896c3f0e8b00a0ae57bcd58b0a444d93ef451a78e54e5a4a9e904b",
+  "file": "Afterburn-DEV-0.66.0.apk",
+  "sha256": "851fd3bc5c9d9ff403379c5fcbaec0526656fd25463f8b77d28b4e8bf3b0ce66",
   "size": 34160616
 }
