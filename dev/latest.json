@@ -1,10 +1,11 @@
 {
-  "versionCode": 81,
-  "versionName": "0.60.0 DEV",
+  "versionCode": 82,
+  "versionName": "0.61.0 DEV",
   "notes": [
-    "The next channel is kept ready, so flipping is much faster"
+    "Fixed: channels freezing while playing",
+    "Changing channels lets go of the last one first, so the provider answers sooner"
   ],
-  "file": "Afterburn-DEV-0.60.0.apk",
-  "sha256": "f86d592704267f77cdff045ee43296ebfab25908730d569c6b0fdb6b039a6302",
+  "file": "Afterburn-DEV-0.61.0.apk",
+  "sha256": "3cf691a92f96fc8c0278459614b0e5fa35cc6775243d3c031a954f0ce7ad779a",
   "size": 33706021
 }
