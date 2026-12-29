@@ -1,13 +1,12 @@
 {
-  "versionCode": 76,
-  "versionName": "0.56.0 DEV",
+  "versionCode": 77,
+  "versionName": "0.57.0 DEV",
   "notes": [
-    "Football: a Field tab with the ball, down, first-down line and every drive",
-    "Top Players: press down, pick a player and see his game and season",
-    "Injuries tab: who's out, and the starters in basketball",
-    "Shot chart for basketball"
+    "Big play alerts: a card when your team scores in another game, one button to jump there",
+    "Ask Michael during a game: the score, how a player is doing, who's out, show me the field",
+    "Sign in with just your user name and password, the server is remembered"
   ],
-  "file": "Afterburn-DEV-0.56.0.apk",
-  "sha256": "9efc8f6c4e174fd454a1482b5b5ec9e66a0f54c0d799d3852ed8c8b87d674cd4",
-  "size": 30083850
+  "file": "Afterburn-DEV-0.57.0.apk",
+  "sha256": "385815240be995f7b7603efefe730766e816ec65f1794d0943f23e81423f551c",
+  "size": 32570850
 }
