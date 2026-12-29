@@ -1,16 +1,12 @@
 {
-  "versionCode": 71,
-  "versionName": "0.51.0 DEV",
+  "versionCode": 72,
+  "versionName": "0.52.0 DEV",
   "notes": [
-    "Tell Me When It's Out now shows on every movie that is only in theaters",
-    "Last night's highlights on Game Day",
-    "The Announcer has a natural voice and can greet anyone by name",
-    "Boxers get their record, reach and past fights",
-    "Copy my setup brings how your movies and live TV groups are arranged",
-    "Player pages: team logo, feet and inches, and the whole story",
-    "Internet speed test fixed"
+    "Search is Michael now: ask for movies, actors, teams, scores, highlights and channels",
+    "Tell him how to narrow it down with play/pause: only the funny ones, from the 90s, under two hours",
+    "Settings, Search: talks back, quiet, or keyboard"
   ],
-  "file": "Afterburn-DEV-0.51.0.apk",
-  "sha256": "4595c94247e967d3f11782309417986cba4e30a9fb345f098659157004744d37",
-  "size": 24560735
+  "file": "Afterburn-DEV-0.52.0.apk",
+  "sha256": "5cc1b65b8ee085729a925dd9d040275795953c0f1e73b1484a05f1dcb818f39b",
+  "size": 28294948
 }
