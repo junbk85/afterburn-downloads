@@ -1,13 +1,10 @@
 {
-  "versionCode": 80,
-  "versionName": "0.59.0 DEV",
+  "versionCode": 81,
+  "versionName": "0.60.0 DEV",
   "notes": [
-    "Michael says the names of movies, shows and games",
-    "Fire TV: the keyboard opens by itself, so the mic button works for Michael",
-    "Team rosters are up to date",
-    "Channels open earlier while you browse"
+    "The next channel is kept ready, so flipping is much faster"
   ],
-  "file": "Afterburn-DEV-0.59.0.apk",
-  "sha256": "f50762675e306415c75dc7eaf92ca86e55f5f2ec7dfa44f3be6c8af39195f664",
+  "file": "Afterburn-DEV-0.60.0.apk",
+  "sha256": "f86d592704267f77cdff045ee43296ebfab25908730d569c6b0fdb6b039a6302",
   "size": 33706021
 }
