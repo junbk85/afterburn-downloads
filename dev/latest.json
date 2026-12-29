@@ -1,12 +1,10 @@
 {
-  "versionCode": 89,
-  "versionName": "0.66.0 DEV",
+  "versionCode": 90,
+  "versionName": "0.66.1 DEV",
   "notes": [
-    "Breaking news is bigger, and everything below it moved down",
-    "News has video: open a story and press OK to watch",
-    "Changing channels skips part of the wait: the next channel's address is asked for ahead of time"
+    "Fixed: Circuits closed the app when Kung Fu Theater was on the list"
   ],
-  "file": "Afterburn-DEV-0.66.0.apk",
-  "sha256": "851fd3bc5c9d9ff403379c5fcbaec0526656fd25463f8b77d28b4e8bf3b0ce66",
+  "file": "Afterburn-DEV-0.66.1.apk",
+  "sha256": "4254ae6fbb745e80c12e456b4df1906d42469fdc6a12f1f0e0d353b642b30b4f",
   "size": 34160616
 }
