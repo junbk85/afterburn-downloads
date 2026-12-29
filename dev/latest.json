@@ -1,13 +1,13 @@
 {
-  "versionCode": 79,
-  "versionName": "0.58.0 DEV",
+  "versionCode": 80,
+  "versionName": "0.59.0 DEV",
   "notes": [
-    "Channels: the picture comes first, and channels open with less waiting",
-    "Actors and directors show on movies from add-ons",
-    "Ultra Max is one tab",
-    "Michael opens on every device"
+    "Michael says the names of movies, shows and games",
+    "Fire TV: the keyboard opens by itself, so the mic button works for Michael",
+    "Team rosters are up to date",
+    "Channels open earlier while you browse"
   ],
-  "file": "Afterburn-DEV-0.58.0.apk",
-  "sha256": "0d520c967e79aac95b22d721de17915991553c9ccda53e6651c514d64ed01ae3",
-  "size": 32570850
+  "file": "Afterburn-DEV-0.59.0.apk",
+  "sha256": "f50762675e306415c75dc7eaf92ca86e55f5f2ec7dfa44f3be6c8af39195f664",
+  "size": 33706021
 }
