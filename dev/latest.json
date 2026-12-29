@@ -1,13 +1,12 @@
 {
-  "versionCode": 87,
-  "versionName": "0.65.0 DEV",
+  "versionCode": 88,
+  "versionName": "0.65.1 DEV",
   "notes": [
-    "Sports has a LEAGUE tab: league leaders, the playoff race, league news and news on your teams",
-    "Every NFL, NBA, MLB and NHL team page has its whole season and its news",
-    "Ask Michael: who leads the NHL, are the Rangers in the playoffs, or Knicks schedule",
-    "The RED ZONE tab is no longer cut off"
+    "Breaking news across the top of Sports. Press OK to read it.",
+    "Fixed: a fight in front ran under the other cards",
+    "Channels that say No Event Scheduled are no longer shown as live fights"
   ],
-  "file": "Afterburn-DEV-0.65.0.apk",
-  "sha256": "587e6ff0a012177af58fa5857259f9d12ee044229f50a73caca45e34469a04ec",
+  "file": "Afterburn-DEV-0.65.1.apk",
+  "sha256": "e46eb4c160896c3f0e8b00a0ae57bcd58b0a444d93ef451a78e54e5a4a9e904b",
   "size": 34160616
 }
