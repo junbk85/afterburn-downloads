@@ -1,13 +1,10 @@
 {
-  "versionCode": 84,
-  "versionName": "0.63.0 DEV",
+  "versionCode": 85,
+  "versionName": "0.63.1 DEV",
   "notes": [
-    "My Morning: Michael reads you the date, the weather, last night's results, today's games and what's new. It opens by itself the first time you start the app each morning.",
-    "Channel Doctor in Settings: learns which channels are fast, freeze or don't open, and puts the best copy first",
-    "Ask Michael about the weather, the date or the time",
-    "Ultra Max opens faster in Shows"
+    "Fixed: Afterburn closed by itself when a channel was opened"
   ],
-  "file": "Afterburn-DEV-0.63.0.apk",
-  "sha256": "3554638eb007a5062348d74caa4b527862f4ea419489c2cc9ab57a520905de3a",
+  "file": "Afterburn-DEV-0.63.1.apk",
+  "sha256": "45305d4e3b8c51cc04c4cb84f81f2f60c0c008b80b9fa9051d698210fffab37e",
   "size": 34070130
 }
