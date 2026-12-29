@@ -1,10 +1,13 @@
 {
-  "versionCode": 78,
-  "versionName": "0.57.1 DEV",
+  "versionCode": 79,
+  "versionName": "0.58.0 DEV",
   "notes": [
-    "Your server is built in: a new device only asks for user name and password"
+    "Channels: the picture comes first, and channels open with less waiting",
+    "Actors and directors show on movies from add-ons",
+    "Ultra Max is one tab",
+    "Michael opens on every device"
   ],
-  "file": "Afterburn-DEV-0.57.1.apk",
-  "sha256": "571faa812b725bd9e50ebe1fc72db780d01a420947665bcc65b39a4b296de512",
+  "file": "Afterburn-DEV-0.58.0.apk",
+  "sha256": "0d520c967e79aac95b22d721de17915991553c9ccda53e6651c514d64ed01ae3",
   "size": 32570850
 }
