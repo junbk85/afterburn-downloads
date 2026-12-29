@@ -1,10 +1,11 @@
 {
-  "versionCode": 85,
-  "versionName": "0.63.1 DEV",
+  "versionCode": 86,
+  "versionName": "0.64.0 DEV",
   "notes": [
-    "Fixed: Afterburn closed by itself when a channel was opened"
+    "Player pages show stats: this season, whole career and the last 5 games",
+    "The team's logo stands behind the player"
   ],
-  "file": "Afterburn-DEV-0.63.1.apk",
-  "sha256": "45305d4e3b8c51cc04c4cb84f81f2f60c0c008b80b9fa9051d698210fffab37e",
-  "size": 34070130
+  "file": "Afterburn-DEV-0.64.0.apk",
+  "sha256": "54f5a5828b6d852435d926c09b67811163b3e05326b3697fda9dae64cdddf031",
+  "size": 34086514
 }
