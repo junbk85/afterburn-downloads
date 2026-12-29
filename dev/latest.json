@@ -1,11 +1,13 @@
 {
-  "versionCode": 75,
-  "versionName": "0.55.0 DEV",
+  "versionCode": 76,
+  "versionName": "0.56.0 DEV",
   "notes": [
-    "Top Players: bigger, closer faces and full names",
-    "Game stats are there the moment the panel opens, and update twice as often"
+    "Football: a Field tab with the ball, down, first-down line and every drive",
+    "Top Players: press down, pick a player and see his game and season",
+    "Injuries tab: who's out, and the starters in basketball",
+    "Shot chart for basketball"
   ],
-  "file": "Afterburn-DEV-0.55.0.apk",
-  "sha256": "0ac9e97ea584edbb6d0673cbba7533a44e2fced0914ed556b338cfead8fd7ce4",
-  "size": 30051082
+  "file": "Afterburn-DEV-0.56.0.apk",
+  "sha256": "9efc8f6c4e174fd454a1482b5b5ec9e66a0f54c0d799d3852ed8c8b87d674cd4",
+  "size": 30083850
 }
