@@ -1,12 +1,10 @@
 {
-  "versionCode": 77,
-  "versionName": "0.57.0 DEV",
+  "versionCode": 78,
+  "versionName": "0.57.1 DEV",
   "notes": [
-    "Big play alerts: a card when your team scores in another game, one button to jump there",
-    "Ask Michael during a game: the score, how a player is doing, who's out, show me the field",
-    "Sign in with just your user name and password, the server is remembered"
+    "Your server is built in: a new device only asks for user name and password"
   ],
-  "file": "Afterburn-DEV-0.57.0.apk",
-  "sha256": "385815240be995f7b7603efefe730766e816ec65f1794d0943f23e81423f551c",
+  "file": "Afterburn-DEV-0.57.1.apk",
+  "sha256": "571faa812b725bd9e50ebe1fc72db780d01a420947665bcc65b39a4b296de512",
   "size": 32570850
 }
