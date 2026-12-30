@@ -1,11 +1,12 @@
 {
-  "versionCode": 96,
-  "versionName": "0.70.0 DEV",
+  "versionCode": 97,
+  "versionName": "0.71.0 DEV",
   "notes": [
-    "4K Archive: press Play and the disc goes into a tray. The light runs along the shelf until your movie is ready.",
-    "Press any button to skip it."
+    "Five new looks: Gotham Vault, Horror Vault, Queens Diamond, Bronx Dynasty and Garden Mecca. Settings, Look of the app",
+    "Each has its own room, lights, disc and movies on the shelves",
+    "The disc moves at about half the speed"
   ],
-  "file": "Afterburn-DEV-0.70.0.apk",
-  "sha256": "705c6d24c331812a4b66c8da54fee174a265078d5d1e0292b7e4659add162026",
-  "size": 34594887
+  "file": "Afterburn-DEV-0.71.0.apk",
+  "sha256": "19f2c7c695fb9526d0d32d1480955ff6849b8c2cb017f7198a24e82e6414fb19",
+  "size": 36218897
 }
