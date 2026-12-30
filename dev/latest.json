@@ -1,12 +1,10 @@
 {
-  "versionCode": 93,
-  "versionName": "0.69.0 DEV",
+  "versionCode": 94,
+  "versionName": "0.69.1 DEV",
   "notes": [
-    "4K Archive: the cases now glide, and the disc rolls out of the case in front.",
-    "Movie names on the covers.",
-    "Every movie shows its year, length, rating and story, and the trailer card follows the case in front."
+    "4K Archive: made lighter. Covers are drawn in the background, and movies are checked one at a time after Home is up."
   ],
-  "file": "Afterburn-DEV-0.69.0.apk",
-  "sha256": "f8e8c8f2c4cf430375d6f829c758dc26baab367daa7b9a6ebce365ab7e81bfa3",
+  "file": "Afterburn-DEV-0.69.1.apk",
+  "sha256": "41f58e149193a6f3c4703c2cdd7ef6ae428e990e4c779e61eec6d7559a1bb50d",
   "size": 34578503
 }
