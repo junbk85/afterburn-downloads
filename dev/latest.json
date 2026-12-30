@@ -1,10 +1,11 @@
 {
-  "versionCode": 94,
-  "versionName": "0.69.1 DEV",
+  "versionCode": 95,
+  "versionName": "0.69.2 DEV",
   "notes": [
-    "4K Archive: made lighter. Covers are drawn in the background, and movies are checked one at a time after Home is up."
+    "4K Archive: slower, even scrolling when you hold the button.",
+    "Movie details show at once when you reopen the app."
   ],
-  "file": "Afterburn-DEV-0.69.1.apk",
-  "sha256": "41f58e149193a6f3c4703c2cdd7ef6ae428e990e4c779e61eec6d7559a1bb50d",
+  "file": "Afterburn-DEV-0.69.2.apk",
+  "sha256": "39a5c11961e55eb949adf8091a1ef29e1a0910c7287ea124834e8c0855513c4c",
   "size": 34578503
 }
