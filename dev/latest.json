@@ -1,11 +1,12 @@
 {
-  "versionCode": 98,
-  "versionName": "0.71.1 DEV",
+  "versionCode": 99,
+  "versionName": "0.72.0 DEV",
   "notes": [
-    "The disc now also slides out of its case at half the speed",
-    "Colors in the new themes no longer mix after a switch"
+    "Settings: hold OK on a row to move it, or send it to the top",
+    "Michael gives a real answer: yes or no, the day it came out and who's in it",
+    "Ask him where to watch it, what it made, how it's rated, who plays whom, what comes next, or how many there are"
   ],
-  "file": "Afterburn-DEV-0.71.1.apk",
-  "sha256": "bc7ce6122d84dd633d4820e506faf1a6fad133a2a6906f68f88a4ef170b10815",
-  "size": 36218897
+  "file": "Afterburn-DEV-0.72.0.apk",
+  "sha256": "4111dfa7e15beaa9d27bfc47702b6c0e5eea9b808f2ff0fda3d16c812464ef87",
+  "size": 36282153
 }
