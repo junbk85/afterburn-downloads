@@ -1,11 +1,12 @@
 {
-  "versionCode": 91,
-  "versionName": "0.67.0 DEV",
+  "versionCode": 92,
+  "versionName": "0.68.0 DEV",
   "notes": [
-    "Pick up on any TV: stop a movie on one TV and go on where you left off on another. Settings, Pick up on any TV.",
-    "Episode calendar: Shows, press Up, Calendar. Or tell Michael: calendar."
+    "New Home look: 4K Archive. Turn it on in Settings, Look of the app.",
+    "Your movies on the shelves, the trailer, and scores for NFL, NBA, NHL and soccer.",
+    "Your other looks are still there."
   ],
-  "file": "Afterburn-DEV-0.67.0.apk",
-  "sha256": "d2c83797ae63075012228eb14931fe71a7ee769c8ea46117072603860d8972ad",
-  "size": 34193384
+  "file": "Afterburn-DEV-0.68.0.apk",
+  "sha256": "5701f7ca00ed194f60320f1008bf6d7bd846f14374805c56f13253ed6a63689f",
+  "size": 34500070
 }
