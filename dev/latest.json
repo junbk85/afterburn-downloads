@@ -1,12 +1,11 @@
 {
-  "versionCode": 97,
-  "versionName": "0.71.0 DEV",
+  "versionCode": 98,
+  "versionName": "0.71.1 DEV",
   "notes": [
-    "Five new looks: Gotham Vault, Horror Vault, Queens Diamond, Bronx Dynasty and Garden Mecca. Settings, Look of the app",
-    "Each has its own room, lights, disc and movies on the shelves",
-    "The disc moves at about half the speed"
+    "The disc now also slides out of its case at half the speed",
+    "Colors in the new themes no longer mix after a switch"
   ],
-  "file": "Afterburn-DEV-0.71.0.apk",
-  "sha256": "19f2c7c695fb9526d0d32d1480955ff6849b8c2cb017f7198a24e82e6414fb19",
+  "file": "Afterburn-DEV-0.71.1.apk",
+  "sha256": "bc7ce6122d84dd633d4820e506faf1a6fad133a2a6906f68f88a4ef170b10815",
   "size": 36218897
 }
