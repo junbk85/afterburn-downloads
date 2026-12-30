@@ -1,12 +1,13 @@
 {
-  "versionCode": 99,
-  "versionName": "0.72.0 DEV",
+  "versionCode": 100,
+  "versionName": "0.73.0 DEV",
   "notes": [
-    "Settings: hold OK on a row to move it, or send it to the top",
-    "Michael gives a real answer: yes or no, the day it came out and who's in it",
-    "Ask him where to watch it, what it made, how it's rated, who plays whom, what comes next, or how many there are"
+    "Two new looks: Darkroom Seven and Crimson Saber Vault, each with its own room, disc, sounds and movies",
+    "Every room is alive now: rain, bats, fireworks, spotlights, embers and more",
+    "The front movie's picture lights up the room. Turn it on or off in Settings, Look of the app",
+    "Theme sounds can be turned off in Settings"
   ],
-  "file": "Afterburn-DEV-0.72.0.apk",
-  "sha256": "4111dfa7e15beaa9d27bfc47702b6c0e5eea9b808f2ff0fda3d16c812464ef87",
-  "size": 36282153
+  "file": "Afterburn-DEV-0.73.0.apk",
+  "sha256": "e28e266203b9a78892c4e9751d805230020823a396efcd3e8a982bb725c29fcb",
+  "size": 36951385
 }
