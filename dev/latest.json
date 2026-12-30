@@ -1,11 +1,11 @@
 {
-  "versionCode": 95,
-  "versionName": "0.69.2 DEV",
+  "versionCode": 96,
+  "versionName": "0.70.0 DEV",
   "notes": [
-    "4K Archive: slower, even scrolling when you hold the button.",
-    "Movie details show at once when you reopen the app."
+    "4K Archive: press Play and the disc goes into a tray. The light runs along the shelf until your movie is ready.",
+    "Press any button to skip it."
   ],
-  "file": "Afterburn-DEV-0.69.2.apk",
-  "sha256": "39a5c11961e55eb949adf8091a1ef29e1a0910c7287ea124834e8c0855513c4c",
-  "size": 34578503
+  "file": "Afterburn-DEV-0.70.0.apk",
+  "sha256": "705c6d24c331812a4b66c8da54fee174a265078d5d1e0292b7e4659add162026",
+  "size": 34594887
 }
