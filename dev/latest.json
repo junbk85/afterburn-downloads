@@ -1,12 +1,13 @@
 {
-  "versionCode": 101,
-  "versionName": "0.74.0 DEV",
+  "versionCode": 102,
+  "versionName": "0.75.0 DEV",
   "notes": [
-    "Theme Builder, in Settings, Home Theme: put your own picture on any look, or make a new look from a photo",
-    "Send photos from your iPhone with a code on the TV, pick one on this TV, or use a picture address",
-    "New look: Black Iron Eclipse, with a great sword, embers, a heartbeat and iron sounds"
+    "Every theme takes over the whole app: its room behind Live TV, Movies, Shows and Sports, its own icons, light, page change, loading wheel and Play animation",
+    "New look: Omega Vault, with steel doors, claw cuts, a ruby beam and deep cinema sounds",
+    "Send several photos at once from your iPhone. They change with the movie in front",
+    "Theme sounds can be turned off in Settings"
   ],
-  "file": "Afterburn-DEV-0.74.0.apk",
-  "sha256": "da2d2a8689bc636ec5ef79e555a0b2f3fd3ff0754280c4f70e9a8eaa63d500e7",
-  "size": 37424401
+  "file": "Afterburn-DEV-0.75.0.apk",
+  "sha256": "605765af02d3563cf3800d0352b2d8f93f442316ddeb826a52ef7c0757db62d8",
+  "size": 37791166
 }
