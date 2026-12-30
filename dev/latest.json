@@ -1,13 +1,12 @@
 {
-  "versionCode": 100,
-  "versionName": "0.73.0 DEV",
+  "versionCode": 101,
+  "versionName": "0.74.0 DEV",
   "notes": [
-    "Two new looks: Darkroom Seven and Crimson Saber Vault, each with its own room, disc, sounds and movies",
-    "Every room is alive now: rain, bats, fireworks, spotlights, embers and more",
-    "The front movie's picture lights up the room. Turn it on or off in Settings, Look of the app",
-    "Theme sounds can be turned off in Settings"
+    "Theme Builder, in Settings, Home Theme: put your own picture on any look, or make a new look from a photo",
+    "Send photos from your iPhone with a code on the TV, pick one on this TV, or use a picture address",
+    "New look: Black Iron Eclipse, with a great sword, embers, a heartbeat and iron sounds"
   ],
-  "file": "Afterburn-DEV-0.73.0.apk",
-  "sha256": "e28e266203b9a78892c4e9751d805230020823a396efcd3e8a982bb725c29fcb",
-  "size": 36951385
+  "file": "Afterburn-DEV-0.74.0.apk",
+  "sha256": "da2d2a8689bc636ec5ef79e555a0b2f3fd3ff0754280c4f70e9a8eaa63d500e7",
+  "size": 37424401
 }
