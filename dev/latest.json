@@ -1,12 +1,13 @@
 {
-  "versionCode": 104,
-  "versionName": "0.77.0 DEV",
+  "versionCode": 105,
+  "versionName": "0.78.0 DEV",
   "notes": [
-    "Every theme now has its own Movies, Shows, Live TV and Sports pages.",
-    "Send a whole theme file (.zip or .html) from your iPhone. Its pictures show on Home, Movies, Shows, Live TV and Sports.",
-    "The menus keep the color of the theme."
+    "A game now goes to its next channel by itself when one doesn't work.",
+    "Every theme has its own cards, Live TV room and scoreboard.",
+    "Picture slots: choose which room each of your pictures goes to.",
+    "New York games come first in Queens, Bronx and Garden."
   ],
-  "file": "Afterburn-DEV-0.77.0.apk",
-  "sha256": "9a188af442d663a31ec19bac61ebd242856ef9f428c0c5661c096d1a72344ab6",
-  "size": 38132327
+  "file": "Afterburn-DEV-0.78.0.apk",
+  "sha256": "864735a865f4e2f67ce5aeee1961bd40f5531e366b97b247d7530cf23a940aea",
+  "size": 38181483
 }
