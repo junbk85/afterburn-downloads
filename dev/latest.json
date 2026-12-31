@@ -1,11 +1,11 @@
 {
-  "versionCode": 106,
-  "versionName": "0.79.0 DEV",
+  "versionCode": 107,
+  "versionName": "0.80.0 DEV",
   "notes": [
-    "Two new themes: Continental Gold and Chrome Judgment.",
-    "Each has its own Home, Movies, Shows, Live TV and Sports rooms, with its own sounds, icons and animations."
+    "New theme: Colony Hive.",
+    "Motion tracker on Home, a tracker screen for Movies, green computer cards for Shows, a tactical wall for Live TV and an airlock scoreboard for Sports."
   ],
-  "file": "Afterburn-DEV-0.79.0.apk",
-  "sha256": "f7d37c5b6bfd7a1e55e41a1389c89baebb75e6c4e2c51d187f5bc0a382fa7e67",
-  "size": 38818297
+  "file": "Afterburn-DEV-0.80.0.apk",
+  "sha256": "099e5a4c04eba71e35a9702d1440e9d82b43c7e3c96dbe6831caae54f5163c03",
+  "size": 39177286
 }
