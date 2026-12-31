@@ -1,14 +1,12 @@
 {
-  "versionCode": 103,
-  "versionName": "0.76.0 DEV",
+  "versionCode": 104,
+  "versionName": "0.77.0 DEV",
   "notes": [
-    "Every theme now has its own sound and animation when you move along the menu and when you change sections.",
-    "Iron Eclipse (was Black Iron Eclipse): new opening, cloak page change, forged disc rim, and new steel and bell sounds.",
-    "The movie poster is printed on the disc in every theme.",
-    "New theme: Thermal Hunt.",
-    "Your own sound per theme, sent from your iPhone. A file with four sounds is used in order: step, title, page, Play."
+    "Every theme now has its own Movies, Shows, Live TV and Sports pages.",
+    "Send a whole theme file (.zip or .html) from your iPhone. Its pictures show on Home, Movies, Shows, Live TV and Sports.",
+    "The menus keep the color of the theme."
   ],
-  "file": "Afterburn-DEV-0.76.0.apk",
-  "sha256": "f90a56767f1b679eab29b860bc4d4cd2f13d1a293db7b97ae9d7215ac76e053a",
-  "size": 38099563
+  "file": "Afterburn-DEV-0.77.0.apk",
+  "sha256": "9a188af442d663a31ec19bac61ebd242856ef9f428c0c5661c096d1a72344ab6",
+  "size": 38132327
 }
