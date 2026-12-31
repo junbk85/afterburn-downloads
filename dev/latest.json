@@ -1,14 +1,13 @@
 {
-  "versionCode": 109,
-  "versionName": "0.82.0 DEV",
+  "versionCode": 110,
+  "versionName": "0.83.0 DEV",
   "notes": [
-    "Michael learns: your taste, your own words, and he writes down what he missed.",
-    "New things to say: something like a movie, two things at once, change the theme, fix the picture or sound, catch me up on a show.",
-    "He asks how a movie was, knows who's watching, and tells you when your team's game is close.",
-    "Chrome Judgment plays the sound from your own theme file.",
-    "The TV guide is right for channels whose guide leaves out end times."
+    "New theme: Midnight Contract. Movies are car windows, shows are rearview mirrors, and a black suit opens between sections.",
+    "Continental Gold is upgraded: black marble, chandeliers, a gold coin disc and a vault door when you press Play.",
+    "Delete themes you don't want in Settings, Home Theme. You can bring them back.",
+    "Theme files put 01_home, 02_movies, 03_sports and 04_trailer pictures in their own places."
   ],
-  "file": "Afterburn-DEV-0.82.0.apk",
-  "sha256": "7aa9532dd187341b53d5f216c37b223692283f8ef91f62c6d3c8a205278d6092",
-  "size": 39412386
+  "file": "Afterburn-DEV-0.83.0.apk",
+  "sha256": "467382bd3253c538d66e6b4e94f25c6b78c5e859999601dcb53bbec0b4d306f1",
+  "size": 39861565
 }
