@@ -1,13 +1,13 @@
 {
-  "versionCode": 110,
-  "versionName": "0.83.0 DEV",
+  "versionCode": 111,
+  "versionName": "0.84.0 DEV",
   "notes": [
-    "New theme: Midnight Contract. Movies are car windows, shows are rearview mirrors, and a black suit opens between sections.",
-    "Continental Gold is upgraded: black marble, chandeliers, a gold coin disc and a vault door when you press Play.",
-    "Delete themes you don't want in Settings, Home Theme. You can bring them back.",
-    "Theme files put 01_home, 02_movies, 03_sports and 04_trailer pictures in their own places."
+    "New theme: Autumn Stalker. Movies are behind closet doors, shows are upstairs windows, and leaves blow through between sections.",
+    "Theme files can bring two sounds: one for entering the theme and a loop for browsing. The loop stops when anything plays.",
+    "Turn it on or off in Settings, Home Theme, Theme audio.",
+    "A theme file can put its own picture on Home, Movies, Shows, Live TV and Sports."
   ],
-  "file": "Afterburn-DEV-0.83.0.apk",
-  "sha256": "467382bd3253c538d66e6b4e94f25c6b78c5e859999601dcb53bbec0b4d306f1",
-  "size": 39861565
+  "file": "Afterburn-DEV-0.84.0.apk",
+  "sha256": "d1abe007a1e41bdc0131c73d494a769251bed9b1bdcda007c109dd5e70e3524d",
+  "size": 40260967
 }
