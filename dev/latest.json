@@ -1,13 +1,14 @@
 {
-  "versionCode": 102,
-  "versionName": "0.75.0 DEV",
+  "versionCode": 103,
+  "versionName": "0.76.0 DEV",
   "notes": [
-    "Every theme takes over the whole app: its room behind Live TV, Movies, Shows and Sports, its own icons, light, page change, loading wheel and Play animation",
-    "New look: Omega Vault, with steel doors, claw cuts, a ruby beam and deep cinema sounds",
-    "Send several photos at once from your iPhone. They change with the movie in front",
-    "Theme sounds can be turned off in Settings"
+    "Every theme now has its own sound and animation when you move along the menu and when you change sections.",
+    "Iron Eclipse (was Black Iron Eclipse): new opening, cloak page change, forged disc rim, and new steel and bell sounds.",
+    "The movie poster is printed on the disc in every theme.",
+    "New theme: Thermal Hunt.",
+    "Your own sound per theme, sent from your iPhone. A file with four sounds is used in order: step, title, page, Play."
   ],
-  "file": "Afterburn-DEV-0.75.0.apk",
-  "sha256": "605765af02d3563cf3800d0352b2d8f93f442316ddeb826a52ef7c0757db62d8",
-  "size": 37791166
+  "file": "Afterburn-DEV-0.76.0.apk",
+  "sha256": "f90a56767f1b679eab29b860bc4d4cd2f13d1a293db7b97ae9d7215ac76e053a",
+  "size": 38099563
 }
