@@ -1,11 +1,12 @@
 {
-  "versionCode": 107,
-  "versionName": "0.80.0 DEV",
+  "versionCode": 108,
+  "versionName": "0.81.0 DEV",
   "notes": [
-    "New theme: Colony Hive.",
-    "Motion tracker on Home, a tracker screen for Movies, green computer cards for Shows, a tactical wall for Live TV and an airlock scoreboard for Sports."
+    "Michael is much smarter: ask about movies in your own words.",
+    "He works out names that were heard wrong and shows close matches instead of giving up.",
+    "He says the release date out loud."
   ],
-  "file": "Afterburn-DEV-0.80.0.apk",
-  "sha256": "099e5a4c04eba71e35a9702d1440e9d82b43c7e3c96dbe6831caae54f5163c03",
-  "size": 39177286
+  "file": "Afterburn-DEV-0.81.0.apk",
+  "sha256": "560e71905009bf418d4a0a88ab41e6c978298ed9b37ccaee2c37996ca3df5aa1",
+  "size": 39256563
 }
