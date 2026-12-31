@@ -1,13 +1,11 @@
 {
-  "versionCode": 105,
-  "versionName": "0.78.0 DEV",
+  "versionCode": 106,
+  "versionName": "0.79.0 DEV",
   "notes": [
-    "A game now goes to its next channel by itself when one doesn't work.",
-    "Every theme has its own cards, Live TV room and scoreboard.",
-    "Picture slots: choose which room each of your pictures goes to.",
-    "New York games come first in Queens, Bronx and Garden."
+    "Two new themes: Continental Gold and Chrome Judgment.",
+    "Each has its own Home, Movies, Shows, Live TV and Sports rooms, with its own sounds, icons and animations."
   ],
-  "file": "Afterburn-DEV-0.78.0.apk",
-  "sha256": "864735a865f4e2f67ce5aeee1961bd40f5531e366b97b247d7530cf23a940aea",
-  "size": 38181483
+  "file": "Afterburn-DEV-0.79.0.apk",
+  "sha256": "f7d37c5b6bfd7a1e55e41a1389c89baebb75e6c4e2c51d187f5bc0a382fa7e67",
+  "size": 38818297
 }
