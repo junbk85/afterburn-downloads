@@ -1,11 +1,10 @@
 {
-  "versionCode": 112,
-  "versionName": "0.84.1 DEV",
+  "versionCode": 113,
+  "versionName": "0.84.2 DEV",
   "notes": [
-    "Autumn Stalker: the closet slats are see-through now, so you can see every poster.",
-    "The wind between sections is a soft breeze, and it's off when your own theme audio is on."
+    "Fixed: picking certain links closed the app. Those links now open, and a link that can't play is skipped."
   ],
-  "file": "Afterburn-DEV-0.84.1.apk",
-  "sha256": "4abf915435b0f68dd76ba83895ce7479ecb805579a13f2eb14910be7fb366298",
-  "size": 40260967
+  "file": "Afterburn-DEV-0.84.2.apk",
+  "sha256": "eeba116c0b109566e549d53608a6c863d577e1ec9f604fd923308504af6d532b",
+  "size": 40359271
 }
