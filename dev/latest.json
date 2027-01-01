@@ -1,11 +1,12 @@
 {
-  "versionCode": 114,
-  "versionName": "0.85.0 DEV",
+  "versionCode": 115,
+  "versionName": "0.86.0 DEV",
   "notes": [
-    "New in Movies and Shows: Netflix Docs & Collections, with 18 collections.",
-    "Netflix documentaries also have their own row on both front pages."
+    "Garden Mecca is now MSG Mecca Ultra V3: a living arena with five rooms of its own.",
+    "A ball goes through the net when you pick a case, change rooms, press Play, or a score comes in.",
+    "Settings, Home Theme: choose Pure Real Swish, Full Court or Off."
   ],
-  "file": "Afterburn-DEV-0.85.0.apk",
-  "sha256": "7ef85ad44d66d509837aa4ccdd5b8498afa9db0f88152b20f69ee85e671fe472",
-  "size": 40359271
+  "file": "Afterburn-DEV-0.86.0.apk",
+  "sha256": "d4a24671dc8306d51b0d4b68ebc93bcd5dad11d11cc4133bd55534b82a3d1782",
+  "size": 40365535
 }
