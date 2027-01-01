@@ -1,12 +1,12 @@
 {
-  "versionCode": 115,
-  "versionName": "0.86.0 DEV",
+  "versionCode": 116,
+  "versionName": "0.86.1 DEV",
   "notes": [
-    "Garden Mecca is now MSG Mecca Ultra V3: a living arena with five rooms of its own.",
-    "A ball goes through the net when you pick a case, change rooms, press Play, or a score comes in.",
-    "Settings, Home Theme: choose Pure Real Swish, Full Court or Off."
+    "MSG Mecca: Play no longer covers the lower cases, and nothing runs off the right side.",
+    "MSG Mecca: browsing makes only a quiet tap. The swish is for changing rooms and Play.",
+    "New: send an entry sting and a shelf loop from your iPhone, for any theme."
   ],
-  "file": "Afterburn-DEV-0.86.0.apk",
-  "sha256": "d4a24671dc8306d51b0d4b68ebc93bcd5dad11d11cc4133bd55534b82a3d1782",
-  "size": 40365535
+  "file": "Afterburn-DEV-0.86.1.apk",
+  "sha256": "b7cec9ce966a05ff2c156ba6788d810e9b7e73fd6d8c5ab8e9db41fbb81a6e92",
+  "size": 40381919
 }
