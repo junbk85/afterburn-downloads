@@ -1,12 +1,11 @@
 {
-  "versionCode": 116,
-  "versionName": "0.86.1 DEV",
+  "versionCode": 117,
+  "versionName": "0.86.2 DEV",
   "notes": [
-    "MSG Mecca: Play no longer covers the lower cases, and nothing runs off the right side.",
-    "MSG Mecca: browsing makes only a quiet tap. The swish is for changing rooms and Play.",
-    "New: send an entry sting and a shelf loop from your iPhone, for any theme."
+    "Fixed: Movies and Shows keep your place when a row like Continue watching appears above it.",
+    "Fixed: a show your provider has no episodes for now lists its episodes, so your add-ons can play it."
   ],
-  "file": "Afterburn-DEV-0.86.1.apk",
-  "sha256": "b7cec9ce966a05ff2c156ba6788d810e9b7e73fd6d8c5ab8e9db41fbb81a6e92",
+  "file": "Afterburn-DEV-0.86.2.apk",
+  "sha256": "3c29eb49220dc6bad902f80088279a0d28dd819a0d35824baf95218a03a67100",
   "size": 40381919
 }
