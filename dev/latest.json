@@ -1,11 +1,13 @@
 {
-  "versionCode": 117,
-  "versionName": "0.86.2 DEV",
+  "versionCode": 118,
+  "versionName": "0.87.0-test DEV",
   "notes": [
-    "Fixed: Movies and Shows keep your place when a row like Continue watching appears above it.",
-    "Fixed: a show your provider has no episodes for now lists its episodes, so your add-ons can play it."
+    "Haddonfield Stalker: Black Moon Edition is here to try: five real rooms, steel shelves, a metal menu and lit scoreboards",
+    "Every room has its own entrance and its own animations",
+    "Import your Haddonfield ZIP to use your own wallpapers and sounds",
+    "SE7EN: The Case Archive is in the list too, but it isn't finished"
   ],
-  "file": "Afterburn-DEV-0.86.2.apk",
-  "sha256": "3c29eb49220dc6bad902f80088279a0d28dd819a0d35824baf95218a03a67100",
-  "size": 40381919
+  "file": "Afterburn-DEV-0.87.0-test.apk",
+  "sha256": "2da380953634b18002e367d69a6bf175f8759428927a78d7a6506ce3a76c70ac",
+  "size": 43521094
 }
