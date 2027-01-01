@@ -1,10 +1,11 @@
 {
-  "versionCode": 113,
-  "versionName": "0.84.2 DEV",
+  "versionCode": 114,
+  "versionName": "0.85.0 DEV",
   "notes": [
-    "Fixed: picking certain links closed the app. Those links now open, and a link that can't play is skipped."
+    "New in Movies and Shows: Netflix Docs & Collections, with 18 collections.",
+    "Netflix documentaries also have their own row on both front pages."
   ],
-  "file": "Afterburn-DEV-0.84.2.apk",
-  "sha256": "eeba116c0b109566e549d53608a6c863d577e1ec9f604fd923308504af6d532b",
+  "file": "Afterburn-DEV-0.85.0.apk",
+  "sha256": "7ef85ad44d66d509837aa4ccdd5b8498afa9db0f88152b20f69ee85e671fe472",
   "size": 40359271
 }
