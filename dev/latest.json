@@ -1,13 +1,12 @@
 {
-  "versionCode": 118,
-  "versionName": "0.87.0-test DEV",
+  "versionCode": 119,
+  "versionName": "0.88.0-test DEV",
   "notes": [
-    "Haddonfield Stalker: Black Moon Edition is here to try: five real rooms, steel shelves, a metal menu and lit scoreboards",
-    "Every room has its own entrance and its own animations",
-    "Import your Haddonfield ZIP to use your own wallpapers and sounds",
-    "SE7EN: The Case Archive is in the list too, but it isn't finished"
+    "Haddonfield: every inside page now has the look, and no more overlapping or ghosting text",
+    "SE7EN: the evidence folder is slower, with real paper and its own sound",
+    "Live TV in both themes: press Left for every group and every channel"
   ],
-  "file": "Afterburn-DEV-0.87.0-test.apk",
-  "sha256": "2da380953634b18002e367d69a6bf175f8759428927a78d7a6506ce3a76c70ac",
-  "size": 43521094
+  "file": "Afterburn-DEV-0.88.0-test.apk",
+  "sha256": "aeaa605bcab9df627ff32ce4286869ba6deaad83976cd0ab2dcfc87164b3c632",
+  "size": 43743385
 }
