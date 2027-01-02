@@ -1,12 +1,14 @@
 {
-  "versionCode": 119,
-  "versionName": "0.88.0-test DEV",
+  "versionCode": 120,
+  "versionName": "0.88.1-test DEV",
   "notes": [
-    "Haddonfield: every inside page now has the look, and no more overlapping or ghosting text",
-    "SE7EN: the evidence folder is slower, with real paper and its own sound",
-    "Live TV in both themes: press Left for every group and every channel"
+    "Movies, Shows and Sports open their full page when you press them again",
+    "Director's Vault and Franchise Universe open again",
+    "Michael: take me to the comedy section",
+    "Channel groups: hold OK to move, put on top or hide",
+    "SE7EN: the doubled words behind the shelves are gone, and the clock keeps time"
   ],
-  "file": "Afterburn-DEV-0.88.0-test.apk",
-  "sha256": "aeaa605bcab9df627ff32ce4286869ba6deaad83976cd0ab2dcfc87164b3c632",
-  "size": 43743385
+  "file": "Afterburn-DEV-0.88.1-test.apk",
+  "sha256": "bc1058c199f045a98f0afa3b5a84551b8cd09e817a4dbb56c753a3b544bf4c7f",
+  "size": 43743381
 }
