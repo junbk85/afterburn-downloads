@@ -1,14 +1,11 @@
 {
-  "versionCode": 121,
-  "versionName": "0.89.0-test DEV",
+  "versionCode": 122,
+  "versionName": "0.90.0-test DEV",
   "notes": [
-    "New theme: Omega Protocol, in Settings, Home Theme",
-    "Channel groups: hold OK to rename, pin, move, hide, restore, or manage the channels inside",
-    "Score cards open every game of that sport, so you pick the game",
-    "Theme animations: full, calm or off. Music and effects volume",
-    "Search shows a card when a picture is missing"
+    "New theme: Enchanted Castle, in Settings, Home Theme. Gold menu on the left and nine magical rooms",
+    "Your theme ZIP puts your eight pictures in Discover and Library, and plays your music"
   ],
-  "file": "Afterburn-DEV-0.89.0-test.apk",
-  "sha256": "c9db25042b7380466cfb8a8c5dff39b8419e7490e6985fa659c517281f48f1e1",
-  "size": 44805851
+  "file": "Afterburn-DEV-0.90.0-test.apk",
+  "sha256": "3ce3d4c08ff3fc79c5e0e88b680130d6a8bdd807f8c52b480dc70b3a1662ed0d",
+  "size": 46064095
 }
